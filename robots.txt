@@ -1,0 +1,48 @@
+# robots.txt for https://drnithin.com/
+User-agent: *
+Allow: /
+Disallow: /scratch/
+Disallow: /essentials/
+Disallow: /scripts/
+Disallow: /node_modules/
+Disallow: /index2.html
+Disallow: /indexold.html
+
+# Answer Engine Optimization (AEO) & AI Search Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://drnithin.com/sitemap.xml
+Sitemap: https://drnithin.com/sitemap-pages.xml
+Sitemap: https://drnithin.com/sitemap-conditions.xml
+Sitemap: https://drnithin.com/sitemap-blogs.xml

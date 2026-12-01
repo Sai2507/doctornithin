@@ -851,6 +851,9 @@ button.is-loading::after {
 }
 
 .btn-hero-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #ffffff;
   color: var(--teal-dark);
   border: 1.5px solid #ffffff;
@@ -1628,7 +1631,8 @@ button.is-loading::after {
   gap: 8px;
 }
 
-.subpage-breadcrumb button {
+.subpage-breadcrumb button,
+.subpage-breadcrumb a {
   background: none;
   border: none;
   padding: 0;
@@ -1637,7 +1641,8 @@ button.is-loading::after {
   font-size: 14.5px;
 }
 
-.subpage-breadcrumb button:hover {
+.subpage-breadcrumb button:hover,
+.subpage-breadcrumb a:hover {
   text-decoration: underline;
 }
 
@@ -2112,6 +2117,9 @@ button.is-loading::after {
 }
 
 .btn-back-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #ffffff;
   color: var(--teal);
   border: none;
@@ -2186,6 +2194,9 @@ button.is-loading::after {
 }
 
 .blog-read-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   align-self: flex-start;
   background: var(--teal);
   color: #ffffff;
@@ -2194,6 +2205,164 @@ button.is-loading::after {
   padding: 10px 20px;
   font-size: 14px;
   font-weight: 600;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.blog-read-btn:hover {
+  background: var(--teal-hover);
+  transform: translateY(-1px);
+}
+
+.home-guides-section {
+  padding: 40px 0 24px;
+  background: #f8fafc;
+}
+
+.seo-aeo-band {
+  background: #ffffff;
+  padding: 56px 20px 64px;
+  border-top: 1px solid var(--border);
+}
+
+.seo-aeo-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.seo-areas-block h2,
+.aeo-faq-heading {
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+  font-weight: 800;
+  color: var(--navy);
+  margin: 0 0 14px;
+  line-height: 1.2;
+}
+
+.seo-areas-desc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.seo-areas-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.seo-area-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  color: var(--teal-dark);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.aeo-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aeo-faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #f8fafc;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aeo-faq-item[open] {
+  background: #ffffff;
+  border-color: var(--teal);
+  box-shadow: var(--shadow-sm);
+}
+
+.aeo-faq-q {
+  cursor: pointer;
+  padding: 15px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.aeo-faq-q::-webkit-details-marker {
+  display: none;
+}
+
+.aeo-faq-q::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+.aeo-faq-item[open] .aeo-faq-q::after {
+  content: "−";
+}
+
+.aeo-faq-a {
+  padding: 0 18px 16px;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: #334155;
+}
+
+.blog-author-box {
+  background: #f0fdfa;
+  border-left: 4px solid var(--teal);
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.blog-areas-bar {
+  margin-top: 28px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--navy);
+}
+
+.blog-faq-section {
+  margin-top: 34px;
+}
+
+.blog-related-wrap {
+  padding: 20px 0 32px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 900px) {
+  .seo-aeo-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
 
 .blog-article-container {
@@ -2506,7 +2675,8 @@ button.is-loading::after {
   gap: 11px;
 }
 
-.footer-pages-list button {
+.footer-pages-list button,
+.footer-pages-list a {
   background: none;
   border: none;
   padding: 0;
@@ -2519,7 +2689,8 @@ button.is-loading::after {
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
 
-.footer-pages-list button:hover {
+.footer-pages-list button:hover,
+.footer-pages-list a:hover {
   opacity: 0.85;
   transform: translateX(3px);
 }

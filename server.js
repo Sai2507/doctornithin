@@ -11,6 +11,8 @@ const MIME_TYPES = {
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -21,13 +23,14 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon'
 };
 
-const COMPRESSIBLE = new Set(['.html', '.css', '.js', '.json', '.svg']);
+const COMPRESSIBLE = new Set(['.html', '.css', '.js', '.json', '.svg', '.txt', '.xml']);
 const memCache = new Map();
 
 function serveOptimizedFile(req, res, filePath) {
   const ext = path.extname(filePath).toLowerCase();
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
-  const cacheControl = ext === '.html' ? 'public, max-age=300' : 'public, max-age=604800';
+  const cacheControl =
+    ext === '.html' || ext === '.xml' || ext === '.txt' ? 'public, max-age=300' : 'public, max-age=604800';
   const acceptGzip = (req.headers['accept-encoding'] || '').includes('gzip');
 
   fs.stat(filePath, (statErr, stats) => {
@@ -90,6 +93,24 @@ try {
   useExpress = false;
 }
 
+function resolveStaticOrIndex(reqPath, candidate, cb) {
+  fs.stat(candidate, (err, st) => {
+    if (!err && st.isFile()) {
+      return cb(candidate, null);
+    }
+    const dirIdx = path.join(candidate, 'index.html');
+    fs.stat(dirIdx, (idxErr, idxSt) => {
+      if (!idxErr && idxSt.isFile()) {
+        if (!reqPath.endsWith('/')) {
+          return cb(null, reqPath + '/');
+        }
+        return cb(dirIdx, null);
+      }
+      return cb(path.join(rootDir, 'index.html'), null);
+    });
+  });
+}
+
 if (useExpress) {
   const express = require('express');
   const app = express();
@@ -104,11 +125,9 @@ if (useExpress) {
     if (!candidate.startsWith(rootDir)) {
       return res.status(403).end('Forbidden');
     }
-    fs.stat(candidate, (err, st) => {
-      if (!err && st.isFile()) {
-        return serveOptimizedFile(req, res, candidate);
-      }
-      return serveOptimizedFile(req, res, path.join(rootDir, 'index.html'));
+    resolveStaticOrIndex(req.path, candidate, (resolvedPath, redirectTo) => {
+      if (redirectTo) return res.redirect(301, redirectTo);
+      return serveOptimizedFile(req, res, resolvedPath);
     });
   });
 
@@ -128,7 +147,13 @@ if (useExpress) {
       res.writeHead(403);
       return res.end('Forbidden');
     }
-    serveOptimizedFile(req, res, candidate);
+    resolveStaticOrIndex(reqPath, candidate, (resolvedPath, redirectTo) => {
+      if (redirectTo) {
+        res.writeHead(301, { Location: redirectTo });
+        return res.end();
+      }
+      return serveOptimizedFile(req, res, resolvedPath);
+    });
   });
 
   server.listen(PORT, () => {

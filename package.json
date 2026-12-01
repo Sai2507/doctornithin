@@ -5,7 +5,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "build": "node scripts/generate-seo.js && node scripts/prepare-dist.js",
+    "build:seo": "node scripts/generate-seo.js"
   },
   "dependencies": {
     "express": "^4.19.2"

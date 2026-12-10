@@ -15,8 +15,6 @@ fs.mkdirSync(distDir, { recursive: true });
 
 const rootFilesToCopy = [
   "index.html",
-  "index2.html",
-  "indexold.html",
   "styles-new.css",
   "styles.css",
   "styles2.css",

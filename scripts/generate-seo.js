@@ -221,7 +221,7 @@ const llmsTxt = `# Dr. Nithin Kumar Bejjanki — Orthopaedic, Arthroscopy & Spor
 - **Hyderabad Areas Served**: ${areas.join(", ")}
 
 ## Core Pages
-- [Home](${siteUrl}/): Overview of Dr. Nithin Kumar Bejjanki, services, patient reviews, and KIMS Hospital Kondapur appointments.
+- [Home](${siteUrl}/): Overview of Dr. Nithin Kumar Bejjanki, clinical services, and KIMS Hospital Kondapur appointments.
 - [About Us](${siteUrl}/about-us/): UK fellowships, surgical qualifications, former national lawn tennis background, and teaching roles.
 - [Conditions & Treatments](${siteUrl}/conditions/): Complete index of 26 knee, shoulder, ankle, elbow, sports injury, and robotic orthopaedic procedures.
 - [Rehabilitation Protocols](${siteUrl}/rehab/): Step-by-step post-surgery physiotherapy & recovery timelines for ACL, PCL, meniscus, rotator cuff & Bankart repairs.

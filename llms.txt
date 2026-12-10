@@ -12,7 +12,7 @@
 - **Hyderabad Areas Served**: Kondapur, Gachibowli, HITEC City, Jubilee Hills, Banjara Hills, Film Nagar, Madhapur, Financial District, Kokapet, Nanakramguda, Manikonda, Nallagandla, Tellapur, Kukatpally, Miyapur, Secunderabad, Hyderabad
 
 ## Core Pages
-- [Home](https://drnithin.com/): Overview of Dr. Nithin Kumar Bejjanki, services, patient reviews, and KIMS Hospital Kondapur appointments.
+- [Home](https://drnithin.com/): Overview of Dr. Nithin Kumar Bejjanki, clinical services, and KIMS Hospital Kondapur appointments.
 - [About Us](https://drnithin.com/about-us/): UK fellowships, surgical qualifications, former national lawn tennis background, and teaching roles.
 - [Conditions & Treatments](https://drnithin.com/conditions/): Complete index of 26 knee, shoulder, ankle, elbow, sports injury, and robotic orthopaedic procedures.
 - [Rehabilitation Protocols](https://drnithin.com/rehab/): Step-by-step post-surgery physiotherapy & recovery timelines for ACL, PCL, meniscus, rotator cuff & Bankart repairs.
@@ -47,7 +47,7 @@
 - [Sports Injury Treatment](https://drnithin.com/conditions/sports-injury-treatment/): Specialized care for sports injuries, combining expert diagnosis, advanced treatment, rehabilitation, and prevention strategies to restore peak athletic performance safely
 - [Sports Nutrition & Recovery Guidance](https://drnithin.com/conditions/sports-nutrition-recovery-guidance/): Personalized nutrition and recovery strategies to enhance performance, prevent injuries, accelerate healing, and sustain peak athletic fitness safely.
 - [Tibial Osteotomy (Knee Realignment)](https://drnithin.com/conditions/tibial-osteotomy-knee-realignment/): Precision High Tibial Osteotomy (HTO) to realign knee mechanical axis, offload damaged compartments, and delay joint replacement.
-- [Total Shoulder Replacement](https://drnithin.com/conditions/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, pain-free joint function.
+- [Total Shoulder Replacement](https://drnithin.com/conditions/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, functional joint mobility.
 
 ## Post-Surgery Rehabilitation Protocols (5)
 - [ACL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/acl-reconstruction-protocol/): Phase-by-phase ACL surgery rehabilitation programme from Day 1 to Week 24 (6 months) by Dr. Nithin Kumar Bejjanki, Joint Clinic, KIMS Hospital, Kondapur, Hyderabad.
@@ -61,7 +61,7 @@
 - [Tendonitis: Causes, Symptoms, Diagnosis, and Treatment](https://drnithin.com/blogs/tendonitis-causes-symptoms-diagnosis-and-treatment/): Complete guide to shoulder, elbow, knee, and Achilles tendonitis causes, diagnosis, and recovery options with Dr. Nithin Kumar Bejjanki at KIMS Kondapur.
 - [Arthroscopic Bankart Repair: Procedure, Recovery, and Patient Guide](https://drnithin.com/blogs/arthroscopic-bankart-repair-procedure-recovery-and-patient-guide/): Patient guide to Arthroscopic Bankart Repair for shoulder dislocation and instability by UK-trained shoulder surgeon Dr. Nithin Kumar Bejjanki, KIMS Kondapur.
 - [ACL Tear & Knee Ligament Surgery in Gachibowli & Kondapur: Complete Athlete Recovery Guide](https://drnithin.com/blogs/acl-tear-surgery-gachibowli-kondapur-hyderabad-athletes-guide/): Specialist ACL reconstruction & keyhole ligament surgery near Gachibowli, Kondapur & Financial District by UK-trained sports surgeon Dr. Nithin Kumar Bejjanki.
-- [Sports Injury & Arthroscopy Care Near Jubilee Hills & Film Nagar: When Keyhole Surgery Helps](https://drnithin.com/blogs/best-orthopaedic-sports-injury-care-jubilee-hills-film-nagar-hyderabad/): Trusted orthopaedic & sports injury specialist serving Jubilee Hills, Film Nagar & Banjara Hills. Advanced knee & shoulder arthroscopy at KIMS Kondapur.
+- [Sports Injury & Arthroscopy Care Near Jubilee Hills & Film Nagar: When Keyhole Surgery Helps](https://drnithin.com/blogs/orthopaedic-sports-injury-care-jubilee-hills-film-nagar-hyderabad/): Trusted orthopaedic & sports injury specialist serving Jubilee Hills, Film Nagar & Banjara Hills. Advanced knee & shoulder arthroscopy at KIMS Kondapur.
 - [Rotator Cuff Tear & Persistent Shoulder Pain in HITEC City & Madhapur: Diagnosis to Arthroscopic Repair](https://drnithin.com/blogs/rotator-cuff-tear-shoulder-pain-hitec-city-madhapur-professionals/): Persistent night shoulder pain or rotator cuff tear in HITEC City, Madhapur & Kondapur? Consult UK Calvert Shoulder Fellow Dr. Nithin Kumar Bejjanki.
 - [Robotic Knee & Orthopaedic Surgery in Hyderabad: What Patients from Banjara Hills & Jubilee Hills Should Know](https://drnithin.com/blogs/robotic-knee-replacement-banjara-hills-jubilee-hills-hyderabad/): Explore sub-millimeter robotic-assisted knee & joint surgery in Hyderabad with UK-trained FRCS orthopaedic surgeon Dr. Nithin Kumar Bejjanki at KIMS Kondapur.
 - [Meniscus Tear Repair vs. Removal: Joint Preservation for Runners in Kokapet & Financial District](https://drnithin.com/blogs/meniscus-tear-preservation-kokapet-financial-district-runners-hyderabad/): Why meniscus repair beats removal for runners in Kokapet, Nanakramguda & Financial District. Consult Dr. Nithin Kumar Bejjanki at KIMS Hospital, Kondapur.

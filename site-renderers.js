@@ -128,6 +128,15 @@
       "@type": "Physician",
       "@id": siteUrl + "/#physician",
       name: doc.name || "Dr. Nithin Kumar Bejjanki",
+      ...(doc.registrationNumber
+        ? {
+            identifier: {
+              "@type": "PropertyValue",
+              propertyID: doc.registrationCouncil || "Medical Registration Number",
+              value: doc.registrationNumber
+            }
+          }
+        : {}),
       url: siteUrl + "/",
       image: absoluteAssetUrl(doc.heroPortrait || "assets/images/hero.webp", siteUrl),
       telephone: doc.phone || "+91-7207171115",
@@ -699,11 +708,11 @@
     ];
     if (homeFaqSchema) homeGraph.push(homeFaqSchema);
     return {
-      title: "Dr. Nithin Kumar Bejjanki | Best Orthopaedic, Arthroscopy & Sports Injury Surgeon in Hyderabad | KIMS Kondapur",
+      title: "Dr. Nithin Kumar Bejjanki | Consultant Orthopaedic, Arthroscopy & Sports Injury Surgeon in Hyderabad | KIMS Kondapur",
       description:
         "Consult Dr. Nithin Kumar Bejjanki (MRCS UK, FRCS Tr & Ortho, MCh Ortho, DSEM IOC) — 24+ yrs experienced Knee, Shoulder, ACL & Robotic Orthopaedic Surgeon at KIMS Hospital, Kondapur serving Gachibowli, Jubilee Hills, Film Nagar, Banjara Hills & HITEC City.",
       keywords:
-        "best orthopaedic surgeon Hyderabad, sports injury doctor Gachibowli Kondapur, arthroscopy surgeon Jubilee Hills Film Nagar, ACL specialist Banjara Hills, KIMS Hospital Kondapur Dr Nithin Kumar Bejjanki",
+        "orthopaedic surgeon Hyderabad, sports injury doctor Gachibowli Kondapur, arthroscopy surgeon Jubilee Hills Film Nagar, ACL specialist Banjara Hills, KIMS Hospital Kondapur Dr Nithin Kumar Bejjanki",
       canonicalUrl: siteUrl + "/",
       ogType: "website",
       image: defaultImg,
@@ -854,24 +863,29 @@
   }
 
   function renderStatsBarHtml() {
+    /* NMC Guideline (Clause 8.1(iii)): Success rates, feedback percentages, and patient counts removed:
+       - 99% Success Rate
+       - 98% Positive feedback
+       - 17K+ Satisfied Patients
+    */
     return `
-      <section class="stats-section" aria-label="Clinical Experience Highlights">
+      <section class="stats-section" aria-label="Clinical Qualifications and Experience">
         <div class="stats-card-box">
           <div class="stat-item">
             <div class="stat-num" data-count-target="24" data-count-suffix="+">24+</div>
             <div class="stat-label">Years Of Experience</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num" data-count-target="99" data-count-suffix="%">99%</div>
-            <div class="stat-label">Success Rate</div>
+            <div class="stat-num">FRCS</div>
+            <div class="stat-label">(Tr &amp; Ortho), UK</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num" data-count-target="98" data-count-suffix="%">98%</div>
-            <div class="stat-label">Positive feedback</div>
+            <div class="stat-num">DSEM</div>
+            <div class="stat-label">IOC Sports Medicine</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num" data-count-target="17" data-count-suffix="K+">17K+</div>
-            <div class="stat-label">Satisfied Patients</div>
+            <div class="stat-num" data-count-target="26" data-count-suffix="">26</div>
+            <div class="stat-label">Conditions &amp; Procedures</div>
           </div>
         </div>
       </section>`;
@@ -1078,6 +1092,11 @@
   function renderHomeView(DB, options) {
     const opts = options || {};
     const bp = opts.basePrefix;
+    const regNo = DB && DB.doctor && DB.doctor.registrationNumber ? DB.doctor.registrationNumber : "";
+    const regCouncil = (DB && DB.doctor && DB.doctor.registrationCouncil) || "Medical Registration No.";
+    const regHtml = regNo
+      ? `<br /><span>${esc(regCouncil)} Reg. No.: <strong>${esc(regNo)}</strong></span>`
+      : `<!-- NMC Explanation III: Add Medical Registration Number in site-data.js (doctor.registrationNumber) -->`;
     return `
       <!-- Dark Teal Hero Section (Layered Ring + Backdrop) -->
       <section class="home-hero-section">
@@ -1086,7 +1105,7 @@
           <div class="hero-left-copy">
             <h1>Dr. Nithin Kumar Bejjanki</h1>
             <p>
-              MRCS (UK), FRCS (Tr &amp; Ortho), MCh Ortho, DSEM (International Olympic Committee), Fellowship Shoulder (UK), Fellowship Knee (UK) &bull; Consultant Orthopaedic, Arthroscopy &amp; Sports Injury Surgeon at KIMS Hospital, Kondapur, Hyderabad
+              MRCS (UK), FRCS (Tr &amp; Ortho), MCh Ortho, DSEM (International Olympic Committee), Fellowship Shoulder (UK), Fellowship Knee (UK) &bull; Consultant Orthopaedic, Arthroscopy &amp; Sports Injury Surgeon at KIMS Hospital, Kondapur, Hyderabad${regHtml}
             </p>
             <div class="hero-btn-group">
               <button type="button" class="btn-hero-outline" onclick="openBookingModal()">
@@ -1118,15 +1137,15 @@
       <section class="checker-wrapper">
         <div class="checker-row" data-reveal="up">
           <div class="checker-teal-box">
-            <h2>Exceptional Care</h2>
+            <h2>Clinical Care &amp; Training</h2>
             <p>
-              Dr. Nithin Kumar Bejjanki is an internationally trained orthopaedic surgeon with <strong>24 years of experience</strong>, specialising in <strong>arthroscopy, sports injuries, complex knee and shoulder conditions, cartilage regeneration, and robotic-assisted surgeries</strong>. With advanced training in the UK under globally renowned surgeons, he brings world-class expertise to every patient.
+              Dr. Nithin Kumar Bejjanki is an internationally trained Consultant Orthopaedic Surgeon with <strong>24 years of experience</strong>, specialising in <strong>arthroscopy, sports injuries, complex knee and shoulder conditions, cartilage regeneration, and robotic-assisted surgeries</strong>. With fellowship training in the UK, he applies evidence-based surgical techniques to patient care.
             </p>
             <p>
-              Having successfully treated <strong>elite athletes, national players, and complex trauma cases</strong>, he is widely respected for his <strong>ethical practice, surgical precision, and outstanding outcomes</strong>. His care extends from elite professionals to everyday patients across Kondapur, Gachibowli, Jubilee Hills, Film Nagar, and Banjara Hills.
+              With clinical experience treating <strong>competitive athletes, national players, and complex trauma cases</strong>, he is committed to <strong>ethical practice and surgical precision</strong>. His consultations serve patients across Kondapur, Gachibowli, Jubilee Hills, Film Nagar, and Banjara Hills.
             </p>
             <p>
-              With a focus on <strong>evidence-based treatments</strong>, cutting-edge techniques, and patient-centered care, Dr. Nithin ensures the best possible recovery, faster return to activity, and long-term joint health.
+              With a focus on <strong>evidence-based treatments</strong> and structured rehabilitation, Dr. Nithin works with patients toward functional recovery, return to activity, and long-term joint health.
             </p>
             <a href="/about-us/" class="checker-cta-link" onclick="return spaNav(event, 'about')">
               Read More &raquo;
@@ -1233,7 +1252,8 @@
         </a>
       </div>
 
-      <div id="homeTestimonialsMount" data-reveal="up">${renderTestimonialsHtml(DB, opts)}</div>
+      <!-- NMC Guideline (Explanation V): Patient testimonials/reviews section commented out -->
+      ${"" /* <div id="homeTestimonialsMount" data-reveal="up">${renderTestimonialsHtml(DB, opts)}</div> */}
 
       ${renderHomeGuidesStripHtml(DB, bp)}
 
@@ -1272,17 +1292,21 @@
         </h2>
         <p class="about-creds-line">
           MRCS (UK), FRCS (Tr &amp; Ortho), MCh Ortho, DSEM (International Olympic Committee).<br />
-          Fellowship Shoulder (UK), Fellowship Knee (UK).
+          Fellowship Shoulder (UK), Fellowship Knee (UK).${
+            DB && DB.doctor && DB.doctor.registrationNumber
+              ? `<br />${esc(DB.doctor.registrationCouncil || "Medical Registration No.")}: <strong>${esc(DB.doctor.registrationNumber)}</strong>`
+              : `<!-- NMC Explanation III: Add Medical Registration Number in site-data.js (doctor.registrationNumber) -->`
+          }
         </p>
       </section>
 
       <section class="about-split-wrap" data-reveal="up">
         <div class="about-bio-panel">
           <p>
-            Dr. Nithin is an accomplished Orthopaedic Surgeon with expertise in Complex Shoulder Injuries, Complex Knee Injuries, Advanced Arthroscopy surgeries, Shoulder replacements, Knee realignment &amp; Latest Cartilage Regeneration.
+            Dr. Nithin is a Consultant Orthopaedic Surgeon with training in Complex Shoulder Injuries, Complex Knee Injuries, Advanced Arthroscopy surgeries, Shoulder replacements, Knee realignment &amp; Cartilage Regeneration.
           </p>
           <p>
-            Considered one of the most ethical and skilful surgeons, Dr. Nithin Kumar Bejjanki is an outstanding Orthopaedic surgeon who specialises in Arthroscopy and Sports Injuries. He has treated many international sports professionals and helped them win medals for the country.
+            Dr. Nithin Kumar Bejjanki specialises in Arthroscopy and Sports Injuries, with clinical experience treating competitive national and international sports professionals.
           </p>
           <p>
             Because of his interest in teaching, Dr. Nithin is an accomplished speaker at national conferences, author of books, and heads the fellowship programme to train junior surgeons in Arthroscopy. His surgical training was carried out at renowned centres in Birmingham, Sheffield, Yorkshire, and London — completing the prestigious Calvert Shoulder Fellowship under Dr. Andrew Wallace and Knee Fellowship under Dr. Andy Williams.

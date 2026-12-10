@@ -1093,9 +1093,8 @@
     const opts = options || {};
     const bp = opts.basePrefix;
     const regNo = DB && DB.doctor && DB.doctor.registrationNumber ? DB.doctor.registrationNumber : "";
-    const regCouncil = (DB && DB.doctor && DB.doctor.registrationCouncil) || "Medical Registration No.";
     const regHtml = regNo
-      ? `<br /><span>${esc(regCouncil)} Reg. No.: <strong>${esc(regNo)}</strong></span>`
+      ? `<br /><span>Medical Reg. No.: <strong>${esc(regNo)}</strong></span>`
       : `<!-- NMC Explanation III: Add Medical Registration Number in site-data.js (doctor.registrationNumber) -->`;
     return `
       <!-- Dark Teal Hero Section (Layered Ring + Backdrop) -->
@@ -1294,7 +1293,7 @@
           MRCS (UK), FRCS (Tr &amp; Ortho), MCh Ortho, DSEM (International Olympic Committee).<br />
           Fellowship Shoulder (UK), Fellowship Knee (UK).${
             DB && DB.doctor && DB.doctor.registrationNumber
-              ? `<br />${esc(DB.doctor.registrationCouncil || "Medical Registration No.")}: <strong>${esc(DB.doctor.registrationNumber)}</strong>`
+              ? `<br />Medical Reg. No.: <strong>${esc(DB.doctor.registrationNumber)}</strong>`
               : `<!-- NMC Explanation III: Add Medical Registration Number in site-data.js (doctor.registrationNumber) -->`
           }
         </p>

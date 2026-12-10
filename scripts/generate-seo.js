@@ -212,7 +212,11 @@ const llmsTxt = `# Dr. Nithin Kumar Bejjanki — Orthopaedic, Arthroscopy & Spor
 > Consultant Orthopaedic, Arthroscopy & Sports Injury Surgeon with 24+ years of surgical experience, practicing at KIMS Hospital, Kondapur, Hyderabad, Telangana 500084. Qualifications: MRCS (UK), FRCS (Tr & Ortho), MCh Ortho, DSEM (International Olympic Committee), Calvert Shoulder Fellowship (London), and Specialist Knee Fellowship (UK).
 
 ## Clinic & Appointment Details
-- **Hospital**: KIMS Hospital, Kondapur, Hyderabad, Telangana 500084, India
+- **Hospital**: KIMS Hospital, Kondapur, Hyderabad, Telangana 500084, India${
+  DB.doctor && DB.doctor.registrationNumber
+    ? `\n- **Medical Reg. No.**: ${DB.doctor.registrationNumber}`
+    : ""
+}
 - **OPD Hours**: Monday to Saturday, 10:00 AM – 7:00 PM
 - **Phone / WhatsApp**: +91-7207171115
 - **Email**: nithindoc@gmail.com

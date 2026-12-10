@@ -4,6 +4,7 @@
 
 ## Clinic & Appointment Details
 - **Hospital**: KIMS Hospital, Kondapur, Hyderabad, Telangana 500084, India
+- **Medical Reg. No.**: 46102
 - **OPD Hours**: Monday to Saturday, 10:00 AM – 7:00 PM
 - **Phone / WhatsApp**: +91-7207171115
 - **Email**: nithindoc@gmail.com

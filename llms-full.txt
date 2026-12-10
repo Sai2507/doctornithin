@@ -22,32 +22,32 @@
 - [Contact & Appointments](https://drnithin.com/contact-us/): Direct appointment scheduling and directions to KIMS Hospital, Kondapur.
 
 ## Specialized Conditions & Procedures (26)
-- [ACL Repair & Reconstruction](https://drnithin.com/acl-repair-reconstruction/): Precise ACL repair and reconstruction to restore knee stability, strength, mobility, and safe return to sports.
-- [Ankle Injury Treatments](https://drnithin.com/ankle-injury-treatments/): Expert ankle injury care to relieve pain, restore stability, strength, mobility, and safe functional recovery.
-- [Arthroscopy for Ankle & Elbow](https://drnithin.com/arthroscopy-for-ankle-elbow/): Minimally invasive arthroscopy to relieve pain, repair injuries, restore joint stability, mobility, and function safely.
-- [Cartilage Regeneration Surgery](https://drnithin.com/cartilage-regeneration-surgery/): Advanced cartilage regeneration surgery to restore joint function, relieve pain, enhance mobility, and prevent degeneration.
-- [Cartilage Repair](https://drnithin.com/cartilage-repair/): Advanced cartilage repair to restore joint function, reduce pain, enhance mobility, and prevent further degeneration
-- [Complex Shoulder Trauma Management](https://drnithin.com/complex-shoulder-trauma-management/): Expert management of complex proximal humerus fractures, dislocations, and multi-ligament shoulder injuries.
-- [Elite Athlete Treatment](https://drnithin.com/elite-athlete-treatment/): Recover stronger, prevent injuries, and achieve peak performance with personalized care for every elite athlete
-- [Elite Sports Injury Management](https://drnithin.com/elite-sports-injury-management/): Expert care to prevent injuries, accelerate recovery, and restore peak performance for professional and high-performance athletes efficiently.
-- [Frozen Shoulder Treatment](https://drnithin.com/frozen-shoulder-treatment/): Expert care to relieve pain, restore shoulder mobility, and regain strength safely and effectively.
-- [Knee Arthroscopy](https://drnithin.com/knee-arthroscopy/): Minimally invasive knee procedure to relieve pain, repair injuries, restore function, and ensure faster recovery safely.
-- [Knee Pain Assessment](https://drnithin.com/knee-pain-assessment/): Accurate diagnosis and personalized care to relieve knee pain, restore mobility, and prevent future injuries.
-- [Ligament Tear Reconstruction (Ankle)](https://drnithin.com/ligament-tear-reconstruction-ankle/): Specialized anatomic ligament reconstruction to restore ankle stability, prevent giving-way, and return to sports.
-- [Meniscus Repair & Preservation](https://drnithin.com/meniscus-repair/): Advanced arthroscopic meniscus repair and preservation to restore knee stability, relieve pain, and protect joint longevity.
-- [Patella Dislocation Management](https://drnithin.com/patella-dislocation-management/): Expert patella dislocation management to restore knee stability, relieve pain, prevent recurrence, and improve mobility
-- [Regenerative Orthopedic Therapies](https://drnithin.com/regenerative-orthopedic-therapies-biologics-healing/): Precise ACL repair and reconstruction to restore knee stability, strength, mobility, and safe return to sports.
-- [Reverse Shoulder Replacement](https://drnithin.com/reverse-shoulder-replacement/): Specialized reverse shoulder arthroplasty to restore arm elevation and relieve pain in complex cuff tear arthropathy.
-- [Revision ACL Surgery](https://drnithin.com/revision-acl-surgery/): MRCS(UK), FRCS(Tr&Ortho), MCh Ortho, DSEM(International Olympic Committee).Fellowship shoulder(UK), Fellowship Knee (UK).
-- [Robotic Orthopedic Surgeries](https://drnithin.com/robotic-orthopedic-surgeries/): Sub-millimeter robotic precision for joint reconstructions ensuring faster recovery and prolonged implant survival.
-- [Rotator Cuff Repair](https://drnithin.com/rotator-cuff-repair/): Advanced rotator cuff repair to relieve pain, restore shoulder strength, mobility, and ensure full recovery
-- [Shoulder Arthroscopy](https://drnithin.com/shoulder-arthroscopy/): Minimally invasive shoulder arthroscopy to relieve pain, repair injuries, restore function, strength, and mobility safely
-- [Shoulder Dislocation & Instability](https://drnithin.com/shoulder-dislocation-instability/): Expert care to restore shoulder stability, prevent recurrent dislocations, relieve pain, and regain full mobility safely.
-- [Shoulder Pain Treatment](https://drnithin.com/shoulder-pain-treatment/): Comprehensive clinical evaluation and targeted non-surgical & surgical relief for acute and chronic shoulder pain.
-- [Sports Injury Treatment](https://drnithin.com/sports-injury-treatment/): Specialized care for sports injuries, combining expert diagnosis, advanced treatment, rehabilitation, and prevention strategies to restore peak athletic performance safely
-- [Sports Nutrition & Recovery Guidance](https://drnithin.com/sports-nutrition-recovery-guidance/): Personalized nutrition and recovery strategies to enhance performance, prevent injuries, accelerate healing, and sustain peak athletic fitness safely.
-- [Tibial Osteotomy (Knee Realignment)](https://drnithin.com/tibial-osteotomy-knee-realignment/): Precision High Tibial Osteotomy (HTO) to realign knee mechanical axis, offload damaged compartments, and delay joint replacement.
-- [Total Shoulder Replacement](https://drnithin.com/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, pain-free joint function.
+- [ACL Repair & Reconstruction](https://drnithin.com/conditions/acl-repair-reconstruction/): Precise ACL repair and reconstruction to restore knee stability, strength, mobility, and safe return to sports.
+- [Ankle Injury Treatments](https://drnithin.com/conditions/ankle-injury-treatments/): Expert ankle injury care to relieve pain, restore stability, strength, mobility, and safe functional recovery.
+- [Arthroscopy for Ankle & Elbow](https://drnithin.com/conditions/arthroscopy-for-ankle-elbow/): Minimally invasive arthroscopy to relieve pain, repair injuries, restore joint stability, mobility, and function safely.
+- [Cartilage Regeneration Surgery](https://drnithin.com/conditions/cartilage-regeneration-surgery/): Advanced cartilage regeneration surgery to restore joint function, relieve pain, enhance mobility, and prevent degeneration.
+- [Cartilage Repair](https://drnithin.com/conditions/cartilage-repair/): Advanced cartilage repair to restore joint function, reduce pain, enhance mobility, and prevent further degeneration
+- [Complex Shoulder Trauma Management](https://drnithin.com/conditions/complex-shoulder-trauma-management/): Expert management of complex proximal humerus fractures, dislocations, and multi-ligament shoulder injuries.
+- [Elite Athlete Treatment](https://drnithin.com/conditions/elite-athlete-treatment/): Recover stronger, prevent injuries, and achieve peak performance with personalized care for every elite athlete
+- [Elite Sports Injury Management](https://drnithin.com/conditions/elite-sports-injury-management/): Expert care to prevent injuries, accelerate recovery, and restore peak performance for professional and high-performance athletes efficiently.
+- [Frozen Shoulder Treatment](https://drnithin.com/conditions/frozen-shoulder-treatment/): Expert care to relieve pain, restore shoulder mobility, and regain strength safely and effectively.
+- [Knee Arthroscopy](https://drnithin.com/conditions/knee-arthroscopy/): Minimally invasive knee procedure to relieve pain, repair injuries, restore function, and ensure faster recovery safely.
+- [Knee Pain Assessment](https://drnithin.com/conditions/knee-pain-assessment/): Accurate diagnosis and personalized care to relieve knee pain, restore mobility, and prevent future injuries.
+- [Ligament Tear Reconstruction (Ankle)](https://drnithin.com/conditions/ligament-tear-reconstruction-ankle/): Specialized anatomic ligament reconstruction to restore ankle stability, prevent giving-way, and return to sports.
+- [Meniscus Repair & Preservation](https://drnithin.com/conditions/meniscus-repair/): Advanced arthroscopic meniscus repair and preservation to restore knee stability, relieve pain, and protect joint longevity.
+- [Patella Dislocation Management](https://drnithin.com/conditions/patella-dislocation-management/): Expert patella dislocation management to restore knee stability, relieve pain, prevent recurrence, and improve mobility
+- [Regenerative Orthopedic Therapies](https://drnithin.com/conditions/regenerative-orthopedic-therapies-biologics-healing/): Precise ACL repair and reconstruction to restore knee stability, strength, mobility, and safe return to sports.
+- [Reverse Shoulder Replacement](https://drnithin.com/conditions/reverse-shoulder-replacement/): Specialized reverse shoulder arthroplasty to restore arm elevation and relieve pain in complex cuff tear arthropathy.
+- [Revision ACL Surgery](https://drnithin.com/conditions/revision-acl-surgery/): MRCS(UK), FRCS(Tr&Ortho), MCh Ortho, DSEM(International Olympic Committee).Fellowship shoulder(UK), Fellowship Knee (UK).
+- [Robotic Orthopedic Surgeries](https://drnithin.com/conditions/robotic-orthopedic-surgeries/): Sub-millimeter robotic precision for joint reconstructions ensuring faster recovery and prolonged implant survival.
+- [Rotator Cuff Repair](https://drnithin.com/conditions/rotator-cuff-repair/): Advanced rotator cuff repair to relieve pain, restore shoulder strength, mobility, and ensure full recovery
+- [Shoulder Arthroscopy](https://drnithin.com/conditions/shoulder-arthroscopy/): Minimally invasive shoulder arthroscopy to relieve pain, repair injuries, restore function, strength, and mobility safely
+- [Shoulder Dislocation & Instability](https://drnithin.com/conditions/shoulder-dislocation-instability/): Expert care to restore shoulder stability, prevent recurrent dislocations, relieve pain, and regain full mobility safely.
+- [Shoulder Pain Treatment](https://drnithin.com/conditions/shoulder-pain-treatment/): Comprehensive clinical evaluation and targeted non-surgical & surgical relief for acute and chronic shoulder pain.
+- [Sports Injury Treatment](https://drnithin.com/conditions/sports-injury-treatment/): Specialized care for sports injuries, combining expert diagnosis, advanced treatment, rehabilitation, and prevention strategies to restore peak athletic performance safely
+- [Sports Nutrition & Recovery Guidance](https://drnithin.com/conditions/sports-nutrition-recovery-guidance/): Personalized nutrition and recovery strategies to enhance performance, prevent injuries, accelerate healing, and sustain peak athletic fitness safely.
+- [Tibial Osteotomy (Knee Realignment)](https://drnithin.com/conditions/tibial-osteotomy-knee-realignment/): Precision High Tibial Osteotomy (HTO) to realign knee mechanical axis, offload damaged compartments, and delay joint replacement.
+- [Total Shoulder Replacement](https://drnithin.com/conditions/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, pain-free joint function.
 
 ## Post-Surgery Rehabilitation Protocols (5)
 - [ACL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/acl-reconstruction-protocol/): Phase-by-phase ACL surgery rehabilitation programme from Day 1 to Week 24 (6 months) by Dr. Nithin Kumar Bejjanki, Joint Clinic, KIMS Hospital, Kondapur, Hyderabad.
@@ -94,7 +94,7 @@ You can book a consultation directly on drnithin.com using the Book Appointment 
 
 ## Detailed Clinical Condition Overviews
 ### ACL Repair & Reconstruction
-URL: https://drnithin.com/acl-repair-reconstruction/
+URL: https://drnithin.com/conditions/acl-repair-reconstruction/
 Category: Knee Specialities
 ACL Repair & Reconstruction is a specialized orthopedic procedure for anterior cruciate ligament (ACL) injuries , common in athletes and active individuals. The ACL is crucial for knee stability, pivoting, and movement , and injuries can lead to instability, pain, and difficulty performing sports or daily activities . Under the guidance of Dr. Nithin Kumar Bejjanki , this procedure restores knee stability and function using advanced surgical techniques and personalized rehabilitation programs .
 **FAQs:**
@@ -105,7 +105,7 @@ ACL Repair & Reconstruction is a specialized orthopedic procedure for anterior c
 - **Will knee function fully return?** With proper rehabilitation, most patients regain full mobility, strength, and stability.
 
 ### Ankle Injury Treatments
-URL: https://drnithin.com/ankle-injury-treatments/
+URL: https://drnithin.com/conditions/ankle-injury-treatments/
 Category: Ankle & Elbow
 Ankle Injury Treatments focus on diagnosing, managing, and rehabilitating injuries of the ankle joint , including sprains, fractures, ligament tears, and tendon injuries . The ankle is a weight-bearing joint essential for walking, running, and sports , making prompt and effective treatment crucial to prevent long-term instability or arthritis. Under the care of Dr. Nithin Kumar Bejjanki , patients benefit from advanced diagnostics, minimally invasive procedures, and personalized rehabilitation programs , ensuring pain relief, restored mobility, and safe return to daily activities or sports .
 **FAQs:**
@@ -116,7 +116,7 @@ Ankle Injury Treatments focus on diagnosing, managing, and rehabilitating injuri
 - **How can future injuries be prevented?** Maintain strength, flexibility, and proprioception exercises, wear supportive footwear, and avoid high-risk activities initially.
 
 ### Arthroscopy for Ankle & Elbow
-URL: https://drnithin.com/arthroscopy-for-ankle-elbow/
+URL: https://drnithin.com/conditions/arthroscopy-for-ankle-elbow/
 Category: Ankle & Elbow
 Arthroscopy for Ankle & Elbow is a minimally invasive orthopedic procedure used to diagnose and treat joint injuries and disorders in the ankle and elbow. Using a small camera (arthroscope) and specialized instruments through tiny incisions, surgeons can repair ligaments, tendons, cartilage, and remove damaged tissue without extensive open surgery. Under the expertise of Dr. Nithin Kumar Bejjanki , patients benefit from precise interventions, faster recovery, and personalized rehabilitation , ensuring pain relief, improved mobility, and early return to activity or sports .
 **FAQs:**
@@ -127,7 +127,7 @@ Arthroscopy for Ankle & Elbow is a minimally invasive orthopedic procedure used 
 - **How effective is arthroscopy compared to open surgery?** Equally effective with faster recovery, minimal scarring, and lower complication rates.
 
 ### Cartilage Regeneration Surgery
-URL: https://drnithin.com/cartilage-regeneration-surgery/
+URL: https://drnithin.com/conditions/cartilage-regeneration-surgery/
 Category: Robotic & Regenerative Biologics
 Cartilage Regeneration Surgery is an advanced orthopedic treatment focused on restoring damaged or worn joint cartilage to relieve chronic pain, enhance joint mobility, and preserve natural joint longevity.
 **FAQs:**
@@ -138,7 +138,7 @@ Cartilage Regeneration Surgery is an advanced orthopedic treatment focused on re
 - **How long does regenerated cartilage last?** With proper rehab and joint care, results can last many years, delaying arthritis progression.
 
 ### Cartilage Repair
-URL: https://drnithin.com/cartilage-repair/
+URL: https://drnithin.com/conditions/cartilage-repair/
 Category: Robotic & Regenerative Biologics
 Cartilage Repair is an advanced orthopedic treatment focused on restoring damaged or worn cartilage in joints , particularly the knee, shoulder, and ankle . Cartilage injuries can result from trauma, sports injuries, arthritis, or degenerative joint disease , causing pain, stiffness, and limited mobility . Under the care of Dr. Nithin Kumar Bejjanki , patients receive precise diagnosis, minimally invasive or surgical repair, and personalized rehabilitation programs , ensuring pain relief, improved joint function, and prevention of further degeneration .
 **FAQs:**
@@ -149,7 +149,7 @@ Cartilage Repair is an advanced orthopedic treatment focused on restoring damage
 - **How long does the repaired cartilage last?** With proper rehab and joint care, results can last many years, delaying osteoarthritis progression.
 
 ### Complex Shoulder Trauma Management
-URL: https://drnithin.com/complex-shoulder-trauma-management/
+URL: https://drnithin.com/conditions/complex-shoulder-trauma-management/
 Category: Shoulder Specialities
 Complex Shoulder Trauma Management is a specialized orthopedic service focused on diagnosing, stabilizing, and treating severe shoulder injuries . Such injuries may result from high-impact trauma, sports accidents, falls, or vehicular accidents and often involve fractures, dislocations, ligament tears, and soft tissue damage . Under the care of Dr. Nithin Kumar Bejjanki , patients receive advanced diagnostics, surgical and non-surgical interventions, and personalized rehabilitation programs aimed at restoring function, strength, and stability in the shoulder joint.
 **FAQs:**
@@ -161,7 +161,7 @@ Complex Shoulder Trauma Management is a specialized orthopedic service focused o
 - **Are there long-term complications?** Rare, but may include stiffness or mild weakness; adherence to rehabilitation reduces risks significantly.
 
 ### Elite Athlete Treatment
-URL: https://drnithin.com/elite-athlete-treatment/
+URL: https://drnithin.com/conditions/elite-athlete-treatment/
 Category: Sports Medicine & Recovery
 Elite Athlete Treatment is a specialized orthopedic and sports medicine service designed to meet the unique needs of professional and high-performance athletes. Injuries in competitive sports can impact careers and performance, making timely diagnosis, advanced treatment, and precise rehabilitation essential. Under the guidance of Dr. Nithin Kumar Bejjanki , an expert in sports injuries and arthroscopy, this service focuses on maximizing recovery, preventing reinjury, and restoring peak athletic performance . Every treatment plan is tailored to the athlete’s sport, level of competition, and long-term goals.
 **FAQs:**
@@ -173,7 +173,7 @@ Elite Athlete Treatment is a specialized orthopedic and sports medicine service 
 - **Can Elite Athlete Treatment prevent future injuries?** Yes. The program focuses on injury prevention strategies, including strengthening exercises, flexibility training, biomechanics assessment, and sports-specific conditioning, reducing the risk of recurrence.
 
 ### Elite Sports Injury Management
-URL: https://drnithin.com/elite-sports-injury-management/
+URL: https://drnithin.com/conditions/elite-sports-injury-management/
 Category: Sports Medicine & Recovery
 Elite Sports Injury Management is a highly specialized service designed for athletes, fitness enthusiasts, and active individuals who demand peak physical performance. Sports injuries not only affect mobility but can also interrupt professional careers, training schedules, and long-term athletic goals. At the forefront of this field, Dr. Nithin Kumar Bejjanki combines advanced orthopedic techniques with personalized rehabilitation strategies to help athletes recover quickly and return to their sport stronger than before. His unique experience as a former national lawn tennis player gives him an in-depth understanding of both the physical and psychological demands athletes face during recovery.
 **FAQs:**
@@ -182,7 +182,7 @@ Elite Sports Injury Management is a highly specialized service designed for athl
 - **Why choose Dr. Nithin Kumar Bejjanki?** He is not only internationally trained but also deeply passionate about sports and fitness. Having been a competitive athlete himself, he understands the mindset of professionals and the importance of a safe, effective, and timely return to sport. His reputation for ethical practice, precision surgeries, and athlete-focused care has made him the preferred orthopedic surgeon for many elite sports professionals.
 
 ### Frozen Shoulder Treatment
-URL: https://drnithin.com/frozen-shoulder-treatment/
+URL: https://drnithin.com/conditions/frozen-shoulder-treatment/
 Category: Shoulder Specialities
 Frozen Shoulder Treatment is a specialized orthopedic service focused on relieving stiffness, pain, and limited range of motion in the shoulder . Also called adhesive capsulitis , this condition commonly affects adults between 40-60 years and can result from injury, surgery, or chronic conditions like diabetes . Under the care of Dr. Nithin Kumar Bejjanki , treatment combines non-surgical therapy, minimally invasive procedures, and personalized rehabilitation to restore mobility, reduce pain, and improve quality of life .
 **FAQs:**
@@ -193,7 +193,7 @@ Frozen Shoulder Treatment is a specialized orthopedic service focused on relievi
 - **Can frozen shoulder recur?** Recurrence is rare but maintaining mobility exercises and regular follow-ups reduces the risk.
 
 ### Knee Arthroscopy
-URL: https://drnithin.com/knee-arthroscopy/
+URL: https://drnithin.com/conditions/knee-arthroscopy/
 Category: Knee Specialities
 Knee Arthroscopy is a minimally invasive surgical procedure used to diagnose and treat various knee joint problems. It allows surgeons to visualize, repair, or remove damaged tissue using small incisions, resulting in faster recovery, reduced pain, and minimal scarring . Led by Dr. Nithin Kumar Bejjanki , the procedure is ideal for patients with meniscus tears, ligament injuries, cartilage damage, or persistent knee pain.
 **FAQs:**
@@ -204,7 +204,7 @@ Knee Arthroscopy is a minimally invasive surgical procedure used to diagnose and
 - **Will knee function fully return?** With proper rehab, most patients regain full mobility, strength, and activity level.
 
 ### Knee Pain Assessment
-URL: https://drnithin.com/knee-pain-assessment/
+URL: https://drnithin.com/conditions/knee-pain-assessment/
 Category: Knee Specialities
 Knee Pain Assessment is a specialized orthopedic service focused on accurate diagnosis and personalized treatment for individuals experiencing knee discomfort. Knee pain can result from injuries, overuse, or underlying conditions such as arthritis. Early assessment is crucial to prevent further damage, improve mobility, and restore optimal knee function . Under the guidance of Dr. Nithin Kumar Bejjanki , the service combines clinical evaluation, advanced imaging, and individualized care plans to address the root cause of pain and ensure effective recovery.
 **FAQs:**
@@ -215,7 +215,7 @@ Knee Pain Assessment is a specialized orthopedic service focused on accurate dia
 - **Can knee pain be prevented?** Yes, with strengthening exercises, proper biomechanics, and activity modifications, long-term knee health can be maintained.
 
 ### Ligament Tear Reconstruction (Ankle)
-URL: https://drnithin.com/ligament-tear-reconstruction-ankle/
+URL: https://drnithin.com/conditions/ligament-tear-reconstruction-ankle/
 Category: Ankle & Elbow
 Ligament Tear Reconstruction (Ankle) is a specialized orthopedic procedure aimed at repairing torn or damaged ligaments that cause ankle instability, pain, or recurrent injuries . Ligament injuries commonly occur due to sports trauma, falls, or accidents and can lead to chronic instability if untreated. Under the expertise of Dr. Nithin Kumar Bejjanki , patients receive advanced surgical repair, minimally invasive techniques, and personalized rehabilitation programs to restore strength, stability, and normal ankle function , enabling safe return to daily activities or athletic performance.
 **FAQs:**
@@ -226,7 +226,7 @@ Ligament Tear Reconstruction (Ankle) is a specialized orthopedic procedure aimed
 - **How can I prevent future ankle injuries?** Maintain strength, flexibility, proprioception exercises, wear supportive footwear, and gradually increase activity intensity.
 
 ### Meniscus Repair & Preservation
-URL: https://drnithin.com/meniscus-repair/
+URL: https://drnithin.com/conditions/meniscus-repair/
 Category: Knee Specialities
 Meniscus Repair is a specialized arthroscopic procedure designed to preserve and repair torn knee meniscus cartilage, restoring joint stability, cushioning, and preventing long-term osteoarthritic wear.
 **FAQs:**
@@ -237,7 +237,7 @@ Meniscus Repair is a specialized arthroscopic procedure designed to preserve and
 - **Can knee pain be prevented?** Yes, with strengthening exercises, proper biomechanics, and activity modifications, long-term knee health can be maintained.
 
 ### Patella Dislocation Management
-URL: https://drnithin.com/patella-dislocation-management/
+URL: https://drnithin.com/conditions/patella-dislocation-management/
 Category: Knee Specialities
 Patella Dislocation Management focuses on diagnosing, treating, and preventing recurrent dislocation of the kneecap (patella) . Patellar dislocation often occurs due to trauma, sports injuries, or anatomical variations , causing pain, swelling, and impaired knee function . Under the care of Dr. Nithin Kumar Bejjanki , patients receive expert evaluation, precise treatment planning, and structured rehabilitation , ensuring pain relief, restored stability, and safe return to daily activities or sports .
 **FAQs:**
@@ -248,7 +248,7 @@ Patella Dislocation Management focuses on diagnosing, treating, and preventing r
 - **Are there risks associated with surgery?** Rare risks include infection, stiffness, or residual instability, minimized with expert surgical technique.
 
 ### Regenerative Orthopedic Therapies
-URL: https://drnithin.com/regenerative-orthopedic-therapies-biologics-healing/
+URL: https://drnithin.com/conditions/regenerative-orthopedic-therapies-biologics-healing/
 Category: Robotic & Regenerative Biologics
 Regenerative Orthopedic Therapies use biologic treatments to promote healing, repair damaged tissues, and restore joint function . These advanced therapies harness the body’s own stem cells, platelet-rich plasma (PRP), and growth factors to accelerate recovery, reduce inflammation, and regenerate cartilage, ligaments, and tendons . Under the guidance of Dr. Nithin Kumar Bejjanki , patients benefit from personalized treatment plans, minimally invasive procedures, and structured rehabilitation , ensuring enhanced healing and improved functional outcomes without traditional surgery.
 **FAQs:**
@@ -259,7 +259,7 @@ Regenerative Orthopedic Therapies use biologic treatments to promote healing, re
 - **How long do the effects last?** Results vary; most patients experience long-term pain relief and functional improvement, especially when combined with rehab.
 
 ### Reverse Shoulder Replacement
-URL: https://drnithin.com/reverse-shoulder-replacement/
+URL: https://drnithin.com/conditions/reverse-shoulder-replacement/
 Category: Shoulder Specialities
 Reverse Shoulder Replacement is a specialized surgical procedure designed for patients with complex shoulder arthritis and irreparable rotator cuff tears, restoring arm elevation, stability, and pain-free motion.
 **FAQs:**
@@ -270,7 +270,7 @@ Reverse Shoulder Replacement is a specialized surgical procedure designed for pa
 - **Can knee pain be prevented?** Yes, with strengthening exercises, proper biomechanics, and activity modifications, long-term knee health can be maintained.
 
 ### Revision ACL Surgery
-URL: https://drnithin.com/revision-acl-surgery/
+URL: https://drnithin.com/conditions/revision-acl-surgery/
 Category: Knee Specialities
 Revision ACL Surgery is a specialized procedure for patients who have had a previous ACL reconstruction but continue to experience knee instability, pain, or graft failure . This surgery aims to restore knee stability, correct previous complications, and enable safe return to athletic or daily activities . Performed by Dr. Nithin Kumar Bejjanki , the procedure uses advanced techniques and personalized rehabilitation plans for optimal outcomes.
 **FAQs:**
@@ -281,7 +281,7 @@ Revision ACL Surgery is a specialized procedure for patients who have had a prev
 - **Will knee stability fully return?** Most patients regain full stability, strength, and confidence with proper rehabilitation.
 
 ### Robotic Orthopedic Surgeries
-URL: https://drnithin.com/robotic-orthopedic-surgeries/
+URL: https://drnithin.com/conditions/robotic-orthopedic-surgeries/
 Category: Robotic & Regenerative Biologics
 Robotic-Assisted Orthopedic Surgery combines cutting-edge computer navigation and robotic precision to optimize implant positioning, protect surrounding ligaments, and ensure faster recovery with lasting durability.
 **FAQs:**
@@ -292,7 +292,7 @@ Robotic-Assisted Orthopedic Surgery combines cutting-edge computer navigation an
 - **How soon can I return to daily activities?** Many patients resume light daily activities within 2-4 weeks, with full functional recovery over 3-6 months.
 
 ### Rotator Cuff Repair
-URL: https://drnithin.com/rotator-cuff-repair/
+URL: https://drnithin.com/conditions/rotator-cuff-repair/
 Category: Shoulder Specialities
 Rotator Cuff Repair is a specialized orthopedic procedure designed to treat tears or injuries in the rotator cuff tendons , which are crucial for shoulder stability and mobility . Rotator cuff injuries often result from trauma, repetitive overhead activity, or degenerative changes due to aging. Under the care of Dr. Nithin Kumar Bejjanki , patients benefit from advanced diagnostic evaluation, minimally invasive arthroscopic techniques, and personalized rehabilitation programs , ensuring effective recovery and restoration of shoulder function.
 **FAQs:**
@@ -304,7 +304,7 @@ Rotator Cuff Repair is a specialized orthopedic procedure designed to treat tear
 - **Will shoulder function fully return?** Most patients regain significant pain relief, mobility, and strength, enabling safe return to daily and sports activities.
 
 ### Shoulder Arthroscopy
-URL: https://drnithin.com/shoulder-arthroscopy/
+URL: https://drnithin.com/conditions/shoulder-arthroscopy/
 Category: Shoulder Specialities
 Shoulder Arthroscopy is a minimally invasive orthopedic procedure used to diagnose and treat a wide range of shoulder problems . It involves the use of a small camera (arthroscope) and specialized instruments inserted through tiny incisions, allowing precise repair of injuries with minimal tissue damage . Under the expertise of Dr. Nithin Kumar Bejjanki , patients benefit from advanced arthroscopic techniques, faster recovery, and personalized rehabilitation programs , ensuring improved shoulder function, reduced pain, and early return to daily activities or sports.
 **FAQs:**
@@ -315,7 +315,7 @@ Shoulder Arthroscopy is a minimally invasive orthopedic procedure used to diagno
 - **How effective is arthroscopy compared to open surgery?** Arthroscopy provides equally effective outcomes with faster recovery, less scarring, and lower complication rates.
 
 ### Shoulder Dislocation & Instability
-URL: https://drnithin.com/shoulder-dislocation-instability/
+URL: https://drnithin.com/conditions/shoulder-dislocation-instability/
 Category: Shoulder Specialities
 Shoulder Dislocation & Instability is a specialized orthopedic service focused on diagnosing, managing, and preventing recurrent shoulder dislocations . The shoulder joint, being highly mobile, is prone to dislocations due to trauma, sports injuries, or repetitive overhead activities . Under the expertise of Dr. Nithin Kumar Bejjanki , patients receive accurate diagnosis, advanced surgical or non-surgical treatment, and personalized rehabilitation programs , ensuring restoration of stability, strength, and functional mobility in the shoulder joint.
 **FAQs:**
@@ -327,7 +327,7 @@ Shoulder Dislocation & Instability is a specialized orthopedic service focused o
 - **How do I prevent future dislocations?** Maintain shoulder strength, flexibility, and proper biomechanics as guided by your physiotherapist.
 
 ### Shoulder Pain Treatment
-URL: https://drnithin.com/shoulder-pain-treatment/
+URL: https://drnithin.com/conditions/shoulder-pain-treatment/
 Category: Shoulder Specialities
 Shoulder Pain Treatment is a specialized orthopedic service focused on diagnosing, managing, and relieving shoulder pain caused by injuries, overuse, or degenerative conditions. The shoulder is one of the most mobile joints in the body, making it prone to rotator cuff injuries, dislocations, and arthritis . Led by Dr. Nithin Kumar Bejjanki , the service combines advanced diagnostics, personalized therapy, and surgical interventions when necessary to restore function, reduce pain, and improve quality of life .
 **FAQs:**
@@ -338,7 +338,7 @@ Shoulder Pain Treatment is a specialized orthopedic service focused on diagnosin
 - **Will shoulder function fully return?** With proper treatment and rehab, most patients regain full mobility, strength, and daily activity function.
 
 ### Sports Injury Treatment
-URL: https://drnithin.com/sports-injury-treatment/
+URL: https://drnithin.com/conditions/sports-injury-treatment/
 Category: Sports Medicine & Recovery
 Sports injuries can affect athletes and fitness enthusiasts at any level, from professionals to those pursuing active lifestyles. They often occur due to overuse, accidents, or sudden impact during physical activity. At AcePlus Clinic, under the care of Dr. Nithin Kumar Bejjanki (MRCS UK, FRCS Tr&Ortho, MCh Ortho, IOC DSEM) , patients receive world-class treatment tailored to restore function, reduce pain, and ensure a safe return to activity. With his international training in the UK and expertise in arthroscopy, regenerative therapies, and advanced orthopedic procedures, Dr. Nithin is a trusted specialist in sports injury care.
 **FAQs:**
@@ -347,7 +347,7 @@ Sports injuries can affect athletes and fitness enthusiasts at any level, from p
 - **Why choose Dr. Nithin Kumar Bejjanki?** He is regarded as one of the most ethical and skilled orthopedic surgeons, with global training and hands-on experience treating elite athletes. His background as a former national-level lawn tennis player gives him unique insight into sports medicine, making him the preferred choice for professionals and active individuals alike.
 
 ### Sports Nutrition & Recovery Guidance
-URL: https://drnithin.com/sports-nutrition-recovery-guidance/
+URL: https://drnithin.com/conditions/sports-nutrition-recovery-guidance/
 Category: Sports Medicine & Recovery
 Sports Nutrition & Recovery Guidance is a specialized program designed to enhance athletic performance, speed up recovery, and maintain overall health . Proper nutrition and recovery strategies are essential for preventing injuries, improving endurance, and supporting long-term performance in professional and high-performance athletes. This program integrates personalized dietary planning, recovery protocols, and performance monitoring to optimize every athlete’s potential.
 **FAQs:**
@@ -358,7 +358,7 @@ Sports Nutrition & Recovery Guidance is a specialized program designed to enhanc
 - **Can this program help prevent injuries?** Yes, tailored nutrition and recovery strategies reduce overuse injuries, enhance healing, and support long-term performance.
 
 ### Tibial Osteotomy (Knee Realignment)
-URL: https://drnithin.com/tibial-osteotomy-knee-realignment/
+URL: https://drnithin.com/conditions/tibial-osteotomy-knee-realignment/
 Category: Knee Specialities
 Tibial Osteotomy (Knee Realignment) is a specialized orthopedic procedure designed to correct knee alignment issues , relieve joint pain , and delay or prevent the progression of osteoarthritis . It involves surgically cutting and reshaping the tibia (shinbone) to redistribute weight across the knee joint, reducing stress on damaged cartilage. Under the expertise of Dr. Nithin Kumar Bejjanki , patients benefit from precise surgical planning, minimally invasive techniques, and personalized rehabilitation programs , enabling pain relief, improved mobility, and enhanced joint function .
 **FAQs:**
@@ -369,7 +369,7 @@ Tibial Osteotomy (Knee Realignment) is a specialized orthopedic procedure design
 - **Are there risks associated with the procedure?** Rare risks include infection, delayed bone healing, or hardware irritation, minimized with expert surgical technique.
 
 ### Total Shoulder Replacement
-URL: https://drnithin.com/total-shoulder-replacement/
+URL: https://drnithin.com/conditions/total-shoulder-replacement/
 Category: Shoulder Specialities
 Total Shoulder Replacement (also called shoulder arthroplasty) is a surgical procedure designed to replace damaged or arthritic shoulder joint surfaces with prosthetic components , restoring pain-free movement, strength, and function . This procedure is recommended for patients with severe osteoarthritis, rheumatoid arthritis, post-traumatic arthritis, or irreparable rotator cuff damage . Under the care of Dr. Nithin Kumar Bejjanki , patients benefit from advanced surgical techniques, personalized preoperative planning, and structured postoperative rehabilitation to achieve optimal shoulder mobility and quality of life.
 **FAQs:**

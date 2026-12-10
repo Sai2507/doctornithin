@@ -128,7 +128,13 @@ writeRoutePage("videos", "videos", null, (bp) => R.renderVideosView(DB, { basePr
 writeRoutePage("contact-us", "contact", null, (bp) => R.renderContactView(DB, { basePrefix: bp }));
 
 for (const cond of DB.conditions) {
-  writeRoutePage(cond.id, "condition", cond.id, (bp) => R.renderConditionDetailView(DB, cond.id, "symptomsTab", { basePrefix: bp }));
+  const legacyDir = path.join(rootDir, cond.id);
+  if (fs.existsSync(legacyDir)) {
+    fs.rmSync(legacyDir, { recursive: true, force: true });
+  }
+  writeRoutePage(path.join("conditions", cond.id), "condition", cond.id, (bp) =>
+    R.renderConditionDetailView(DB, cond.id, "symptomsTab", { basePrefix: bp })
+  );
 }
 
 const rehabList = DB.rehab || [];
@@ -226,7 +232,7 @@ const llmsTxt = `# Dr. Nithin Kumar Bejjanki — Orthopaedic, Arthroscopy & Spor
 
 ## Specialized Conditions & Procedures (26)
 ${DB.conditions
-  .map((c) => `- [${c.title}](${siteUrl}/${c.id}/): ${c.tagline}`)
+  .map((c) => `- [${c.title}](${siteUrl}/conditions/${c.id}/): ${c.tagline}`)
   .join("\n")}
 
 ## Post-Surgery Rehabilitation Protocols (${rehabList.length})
@@ -255,7 +261,7 @@ ${DB.conditions
     const faqBlock = faqs.length
       ? "\n**FAQs:**\n" + faqs.map((f) => `- **${f.q}** ${f.a}`).join("\n")
       : "";
-    return `### ${c.title}\nURL: ${siteUrl}/${c.id}/\nCategory: ${c.category}\n${c.overview}${faqBlock}`;
+    return `### ${c.title}\nURL: ${siteUrl}/conditions/${c.id}/\nCategory: ${c.category}\n${c.overview}${faqBlock}`;
   })
   .join("\n\n")}
 
@@ -376,7 +382,7 @@ const pagesSitemap = renderUrlSetXml([
 
 const conditionsSitemap = renderUrlSetXml(
   DB.conditions.map((c) => ({
-    loc: `${siteUrl}/${c.id}/`,
+    loc: `${siteUrl}/conditions/${c.id}/`,
     lastmod: todayISO,
     changefreq: "monthly",
     priority: "0.85",

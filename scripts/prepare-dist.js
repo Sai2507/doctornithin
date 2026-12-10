@@ -47,8 +47,7 @@ const dirsToCopy = [
   "blogs",
   "gallery",
   "videos",
-  "contact-us",
-  ...DB.conditions.map((c) => c.id)
+  "contact-us"
 ];
 
 for (const dir of dirsToCopy) {

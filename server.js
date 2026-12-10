@@ -106,6 +106,16 @@ function resolveStaticOrIndex(reqPath, candidate, cb) {
         }
         return cb(dirIdx, null);
       }
+      const slug = reqPath.replace(/^\/+|\/+$/g, '');
+      if (slug && !slug.includes('/')) {
+        const legacyCondIdx = path.join(rootDir, 'conditions', slug, 'index.html');
+        return fs.stat(legacyCondIdx, (condErr, condSt) => {
+          if (!condErr && condSt.isFile()) {
+            return cb(null, '/conditions/' + slug + '/');
+          }
+          return cb(path.join(rootDir, 'index.html'), null);
+        });
+      }
       return cb(path.join(rootDir, 'index.html'), null);
     });
   });

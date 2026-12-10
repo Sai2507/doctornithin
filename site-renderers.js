@@ -66,7 +66,7 @@
         return "/conditions/";
       case "condition": {
         const condId = param || (DB && DB.conditions && DB.conditions[0] && DB.conditions[0].id) || "acl-repair-reconstruction";
-        return "/" + condId + "/";
+        return "/conditions/" + condId + "/";
       }
       case "rehab":
         return "/rehab/";
@@ -326,7 +326,7 @@
                 "@type": "ListItem",
                 position: idx + 1,
                 name: c.title,
-                url: siteUrl + "/" + c.id + "/"
+                url: siteUrl + "/conditions/" + c.id + "/"
               }))
             }
           },
@@ -337,7 +337,7 @@
 
     if (view === "condition") {
       const cond = (DB.conditions || []).find((c) => c.id === param) || DB.conditions[0];
-      const routePath = "/" + cond.id + "/";
+      const routePath = "/conditions/" + cond.id + "/";
       const breadcrumbs = [
         { name: "Home", path: "/" },
         { name: "Conditions", path: "/conditions/" },
@@ -1204,7 +1204,7 @@
       <section class="home-services-grid">
         <article class="home-service-card" data-reveal="up" style="--reveal-delay: 40ms" onclick="navigateCondition('elite-sports-injury-management')">
           <img src="${esc(assetUrl("assets/images/435829-68b7a10c64179-768x512.webp", bp))}" alt="Elite Sports Injury Management" loading="lazy" decoding="async" />
-          <h3><a href="/elite-sports-injury-management/" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'elite-sports-injury-management')">Elite Sports Injury Management</a></h3>
+          <h3><a href="${esc(routeFor("condition", "elite-sports-injury-management", DB))}" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'elite-sports-injury-management')">Elite Sports Injury Management</a></h3>
           <p>
             Comprehensive treatment for athletes, addressing ligament, cartilage, and shoulder injuries with advanced surgeries, rehabilitation, and rapid return-to-sport solutions.
           </p>
@@ -1212,7 +1212,7 @@
 
         <article class="home-service-card is-highlighted" data-reveal="up" style="--reveal-delay: 120ms" onclick="navigateCondition('shoulder-arthroscopy')">
           <img src="${esc(assetUrl("assets/images/webp/59166653_arthroscopy_shoulder_18-1-e1758697141798.webp", bp))}" alt="Shoulder Arthroscopy" loading="lazy" decoding="async" />
-          <h3><a href="/shoulder-arthroscopy/" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'shoulder-arthroscopy')">Shoulder Arthroscopy</a></h3>
+          <h3><a href="${esc(routeFor("condition", "shoulder-arthroscopy", DB))}" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'shoulder-arthroscopy')">Shoulder Arthroscopy</a></h3>
           <p>
             Minimally invasive shoulder arthroscopy to relieve pain, repair rotator cuff tears and instability, and restore shoulder strength, function, and mobility safely.
           </p>
@@ -1220,7 +1220,7 @@
 
         <article class="home-service-card" data-reveal="up" style="--reveal-delay: 200ms" onclick="navigateCondition('knee-arthroscopy')">
           <img src="${esc(assetUrl("assets/images/17617-68b7aaceedb11-768x512.webp", bp))}" alt="Knee Arthroscopy" loading="lazy" decoding="async" />
-          <h3><a href="/knee-arthroscopy/" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'knee-arthroscopy')">Knee Arthroscopy</a></h3>
+          <h3><a href="${esc(routeFor("condition", "knee-arthroscopy", DB))}" onclick="event.stopPropagation(); return spaNav(event, 'condition', 'knee-arthroscopy')">Knee Arthroscopy</a></h3>
           <p>
             Minimally invasive knee surgery to repair ligaments, meniscus, cartilage, and other injuries, ensuring faster recovery and improved joint function.
           </p>

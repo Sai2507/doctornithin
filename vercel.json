@@ -8,7 +8,17 @@
     { "source": "/about", "destination": "/about-us/", "permanent": true },
     { "source": "/about/", "destination": "/about-us/", "permanent": true },
     { "source": "/contact", "destination": "/contact-us/", "permanent": true },
-    { "source": "/contact/", "destination": "/contact-us/", "permanent": true }
+    { "source": "/contact/", "destination": "/contact-us/", "permanent": true },
+    {
+      "source": "/:slug(acl-repair-reconstruction|ankle-injury-treatments|arthroscopy-for-ankle-elbow|cartilage-regeneration-surgery|cartilage-repair|complex-shoulder-trauma-management|elite-athlete-treatment|elite-sports-injury-management|frozen-shoulder-treatment|knee-arthroscopy|knee-pain-assessment|ligament-tear-reconstruction-ankle|meniscus-repair|patella-dislocation-management|regenerative-orthopedic-therapies-biologics-healing|reverse-shoulder-replacement|revision-acl-surgery|robotic-orthopedic-surgeries|rotator-cuff-repair|shoulder-arthroscopy|shoulder-dislocation-instability|shoulder-pain-treatment|sports-injury-treatment|sports-nutrition-recovery-guidance|tibial-osteotomy-knee-realignment|total-shoulder-replacement)",
+      "destination": "/conditions/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/:slug(acl-repair-reconstruction|ankle-injury-treatments|arthroscopy-for-ankle-elbow|cartilage-regeneration-surgery|cartilage-repair|complex-shoulder-trauma-management|elite-athlete-treatment|elite-sports-injury-management|frozen-shoulder-treatment|knee-arthroscopy|knee-pain-assessment|ligament-tear-reconstruction-ankle|meniscus-repair|patella-dislocation-management|regenerative-orthopedic-therapies-biologics-healing|reverse-shoulder-replacement|revision-acl-surgery|robotic-orthopedic-surgeries|rotator-cuff-repair|shoulder-arthroscopy|shoulder-dislocation-instability|shoulder-pain-treatment|sports-injury-treatment|sports-nutrition-recovery-guidance|tibial-osteotomy-knee-realignment|total-shoulder-replacement)/",
+      "destination": "/conditions/:slug/",
+      "permanent": true
+    }
   ],
   "headers": [
     {

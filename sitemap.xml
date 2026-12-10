@@ -2,14 +2,18 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://drnithin.com/sitemap-pages.xml</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://drnithin.com/sitemap-conditions.xml</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://drnithin.com/sitemap-rehab.xml</loc>
+    <lastmod>2026-12-10</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://drnithin.com/sitemap-blogs.xml</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </sitemap>
 </sitemapindex>

@@ -28,6 +28,7 @@ const rootFilesToCopy = [
   "sitemap.xml",
   "sitemap-pages.xml",
   "sitemap-conditions.xml",
+  "sitemap-rehab.xml",
   "sitemap-blogs.xml"
 ];
 
@@ -42,6 +43,7 @@ const dirsToCopy = [
   "assets",
   "about-us",
   "conditions",
+  "rehab",
   "blogs",
   "gallery",
   "videos",

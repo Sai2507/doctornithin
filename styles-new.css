@@ -287,7 +287,7 @@ button.is-loading::after {
 }
 
 .desktop-nav-spacer {
-  width: 140px;
+  width: 96px;
   flex-shrink: 0;
 }
 
@@ -295,7 +295,7 @@ button.is-loading::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: 24px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -2358,6 +2358,157 @@ button.is-loading::after {
   border-top: 1px solid var(--border);
 }
 
+/* Rehabilitation Protocol Reader */
+.rehab-meta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.rehab-cond-pill,
+.rehab-print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--teal);
+  color: var(--teal);
+  background: #f0fdfa;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.rehab-cond-pill:hover,
+.rehab-print-btn:hover {
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.rehab-principles-box {
+  margin: 24px 0;
+  padding: 20px 22px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 8px;
+}
+
+.rehab-principles-box h2 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  color: #92400e;
+}
+
+.rehab-principles-box p,
+.rehab-principles-box li {
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: #451a03;
+}
+
+.rehab-principles-box ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.rehab-phases-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 26px;
+}
+
+.rehab-phase-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.rehab-phase-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.rehab-phase-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--teal);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.rehab-phase-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--navy);
+}
+
+.rehab-goals-box {
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+}
+
+.rehab-goals-box strong {
+  display: block;
+  color: var(--teal-dark);
+  font-size: 14px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rehab-goals-box ul,
+.rehab-group-block ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+.rehab-group-block {
+  margin-top: 14px;
+}
+
+.rehab-group-block h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+@media print {
+  .top-utility-bar,
+  .main-header,
+  .site-footer,
+  .whatsapp-fab,
+  .rehab-print-btn,
+  .rehab-cond-pill,
+  .blog-related-wrap {
+    display: none !important;
+  }
+  .rehab-phase-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+
 @media (max-width: 900px) {
   .seo-aeo-inner {
     grid-template-columns: 1fr;
@@ -2943,14 +3094,17 @@ button.is-loading::after {
 /* --------------------------------------------------------------------------
    RESPONSIVE BREAKPOINTS (Tablet, Mobile, Extra-Small 200px-475px)
    -------------------------------------------------------------------------- */
-@media (max-width: 1024px) {
+@media (max-width: 1120px) {
   .desktop-nav-spacer {
     display: none;
   }
 
   .main-nav-links {
-    gap: 18px;
+    gap: 16px;
   }
+}
+
+@media (max-width: 1024px) {
 
   .hero-green-orb {
     width: clamp(255px, 31vw, 340px);

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://drnithin.com/rehab/acl-reconstruction-protocol/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drnithin.com/assets/images/19250839-68b7abf27f1dc-e1756880968231-768x468.webp</image:loc>
+      <image:title>ACL Reconstruction Rehabilitation Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drnithin.com/rehab/arthroscopic-rotator-cuff-repair-protocol/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drnithin.com/assets/images/58298-68b7b6f3044ec-1-768x432.webp</image:loc>
+      <image:title>Arthroscopic Rotator Cuff Repair Physio Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drnithin.com/rehab/bankart-repair-rehab-protocol/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drnithin.com/assets/images/webp/EN-DRNI-B-OR-CN2301-V2_20251118_125303_v1-768x512.webp</image:loc>
+      <image:title>Bankart Repair Rehabilitation Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drnithin.com/rehab/meniscal-repair-rehab-protocol/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drnithin.com/assets/images/2150321574-1-68b7aa09a42f9-768x512.webp</image:loc>
+      <image:title>Meniscal Repair Rehabilitation Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://drnithin.com/rehab/pcl-reconstruction-rehabilitation-protocol/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://drnithin.com/assets/images/2151237498-68b7ad7557084-1-e1756880879149-768x486.webp</image:loc>
+      <image:title>PCL Reconstruction Rehabilitation Protocol</image:title>
+    </image:image>
+  </url>
+</urlset>

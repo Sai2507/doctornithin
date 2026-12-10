@@ -15,6 +15,7 @@
 - [Home](https://drnithin.com/): Overview of Dr. Nithin Kumar Bejjanki, services, patient reviews, and KIMS Hospital Kondapur appointments.
 - [About Us](https://drnithin.com/about-us/): UK fellowships, surgical qualifications, former national lawn tennis background, and teaching roles.
 - [Conditions & Treatments](https://drnithin.com/conditions/): Complete index of 26 knee, shoulder, ankle, elbow, sports injury, and robotic orthopaedic procedures.
+- [Rehabilitation Protocols](https://drnithin.com/rehab/): Step-by-step post-surgery physiotherapy & recovery timelines for ACL, PCL, meniscus, rotator cuff & Bankart repairs.
 - [Orthopaedic Blogs & Patient Guides](https://drnithin.com/blogs/): Evidence-based recovery guides tailored for Hyderabad patients and athletes.
 - [Clinical Gallery](https://drnithin.com/gallery/): Hospital facilities, surgical setups, conferences, and athlete consultations.
 - [Educational Videos](https://drnithin.com/videos/): Interviews and clinical procedure guides.
@@ -47,6 +48,13 @@
 - [Sports Nutrition & Recovery Guidance](https://drnithin.com/sports-nutrition-recovery-guidance/): Personalized nutrition and recovery strategies to enhance performance, prevent injuries, accelerate healing, and sustain peak athletic fitness safely.
 - [Tibial Osteotomy (Knee Realignment)](https://drnithin.com/tibial-osteotomy-knee-realignment/): Precision High Tibial Osteotomy (HTO) to realign knee mechanical axis, offload damaged compartments, and delay joint replacement.
 - [Total Shoulder Replacement](https://drnithin.com/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, pain-free joint function.
+
+## Post-Surgery Rehabilitation Protocols (5)
+- [ACL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/acl-reconstruction-protocol/): Phase-by-phase ACL surgery rehabilitation programme from Day 1 to Week 24 (6 months) by Dr. Nithin Kumar Bejjanki, Joint Clinic, KIMS Hospital, Kondapur, Hyderabad.
+- [Arthroscopic Rotator Cuff Repair Physio Protocol](https://drnithin.com/rehab/arthroscopic-rotator-cuff-repair-protocol/): Post-operative Arthroscopic Rotator Cuff Repair physiotherapy protocol (0-3 weeks, 3-6 weeks, 6-12 weeks, and 12 weeks-6 months) by Dr. Nithin Kumar Bejjanki, KIMS Kondapur.
+- [Bankart Repair Rehabilitation Protocol](https://drnithin.com/rehab/bankart-repair-rehab-protocol/): Detailed Bankart Repair rehab protocol from Week 1 to 6 Months—covering sling protection, rotation limits, scapular strengthening, and throwing return by Dr. Nithin Bejjanki.
+- [Meniscal Repair Rehabilitation Protocol](https://drnithin.com/rehab/meniscal-repair-rehab-protocol/): 5-stage Meniscal Repair rehabilitation protocol covering peripheral vs complex tears, weight-bearing, ROM progression, and return to running/sports by Dr. Nithin Bejjanki.
+- [PCL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/pcl-reconstruction-rehabilitation-protocol/): Structured 24-week PCL surgery rehabilitation programme covering 6-week PCL brace protection, 0-30° early ROM, quad strengthening & return to sports by Dr. Nithin Bejjanki.
 
 ## Patient Guides & Hyderabad Local Articles (12)
 - [Recognizing Rheumatoid Arthritis Symptoms: A Guide for the General Public](https://drnithin.com/blogs/recognizing-rheumatoid-arthritis-symptoms-a-guide-for-the-general-public/): Learn early rheumatoid arthritis symptoms, joint stiffness signs, and when to consult Dr. Nithin Kumar Bejjanki at KIMS Hospital, Kondapur, Hyderabad.

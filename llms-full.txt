@@ -15,6 +15,7 @@
 - [Home](https://drnithin.com/): Overview of Dr. Nithin Kumar Bejjanki, services, patient reviews, and KIMS Hospital Kondapur appointments.
 - [About Us](https://drnithin.com/about-us/): UK fellowships, surgical qualifications, former national lawn tennis background, and teaching roles.
 - [Conditions & Treatments](https://drnithin.com/conditions/): Complete index of 26 knee, shoulder, ankle, elbow, sports injury, and robotic orthopaedic procedures.
+- [Rehabilitation Protocols](https://drnithin.com/rehab/): Step-by-step post-surgery physiotherapy & recovery timelines for ACL, PCL, meniscus, rotator cuff & Bankart repairs.
 - [Orthopaedic Blogs & Patient Guides](https://drnithin.com/blogs/): Evidence-based recovery guides tailored for Hyderabad patients and athletes.
 - [Clinical Gallery](https://drnithin.com/gallery/): Hospital facilities, surgical setups, conferences, and athlete consultations.
 - [Educational Videos](https://drnithin.com/videos/): Interviews and clinical procedure guides.
@@ -47,6 +48,13 @@
 - [Sports Nutrition & Recovery Guidance](https://drnithin.com/sports-nutrition-recovery-guidance/): Personalized nutrition and recovery strategies to enhance performance, prevent injuries, accelerate healing, and sustain peak athletic fitness safely.
 - [Tibial Osteotomy (Knee Realignment)](https://drnithin.com/tibial-osteotomy-knee-realignment/): Precision High Tibial Osteotomy (HTO) to realign knee mechanical axis, offload damaged compartments, and delay joint replacement.
 - [Total Shoulder Replacement](https://drnithin.com/total-shoulder-replacement/): Anatomic total shoulder arthroplasty designed to relieve severe osteoarthritis and restore smooth, pain-free joint function.
+
+## Post-Surgery Rehabilitation Protocols (5)
+- [ACL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/acl-reconstruction-protocol/): Phase-by-phase ACL surgery rehabilitation programme from Day 1 to Week 24 (6 months) by Dr. Nithin Kumar Bejjanki, Joint Clinic, KIMS Hospital, Kondapur, Hyderabad.
+- [Arthroscopic Rotator Cuff Repair Physio Protocol](https://drnithin.com/rehab/arthroscopic-rotator-cuff-repair-protocol/): Post-operative Arthroscopic Rotator Cuff Repair physiotherapy protocol (0-3 weeks, 3-6 weeks, 6-12 weeks, and 12 weeks-6 months) by Dr. Nithin Kumar Bejjanki, KIMS Kondapur.
+- [Bankart Repair Rehabilitation Protocol](https://drnithin.com/rehab/bankart-repair-rehab-protocol/): Detailed Bankart Repair rehab protocol from Week 1 to 6 Months—covering sling protection, rotation limits, scapular strengthening, and throwing return by Dr. Nithin Bejjanki.
+- [Meniscal Repair Rehabilitation Protocol](https://drnithin.com/rehab/meniscal-repair-rehab-protocol/): 5-stage Meniscal Repair rehabilitation protocol covering peripheral vs complex tears, weight-bearing, ROM progression, and return to running/sports by Dr. Nithin Bejjanki.
+- [PCL Reconstruction Rehabilitation Protocol](https://drnithin.com/rehab/pcl-reconstruction-rehabilitation-protocol/): Structured 24-week PCL surgery rehabilitation programme covering 6-week PCL brace protection, 0-30° early ROM, quad strengthening & return to sports by Dr. Nithin Bejjanki.
 
 ## Patient Guides & Hyderabad Local Articles (12)
 - [Recognizing Rheumatoid Arthritis Symptoms: A Guide for the General Public](https://drnithin.com/blogs/recognizing-rheumatoid-arthritis-symptoms-a-guide-for-the-general-public/): Learn early rheumatoid arthritis symptoms, joint stiffness signs, and when to consult Dr. Nithin Kumar Bejjanki at KIMS Hospital, Kondapur, Hyderabad.
@@ -371,6 +379,59 @@ Total Shoulder Replacement (also called shoulder arthroplasty) is a surgical pro
 - **How long does the implant last?** Modern prosthetics typically last 15-20 years, depending on activity level and care.
 - **Can I play sports after surgery?** Low-impact sports are allowed after 6-9 months; high-impact activities should be discussed with your surgeon.
 - **What are the risks of surgery?** Rare complications include infection, dislocation, stiffness, or implant loosening, minimized with proper surgical technique and rehab.
+
+---
+
+## Detailed Rehab Protocol Summaries & FAQs
+### ACL Reconstruction Rehabilitation Protocol
+URL: https://drnithin.com/rehab/acl-reconstruction-protocol/
+Duration: 24 Weeks (6 Months)
+Category: Knee Rehabilitation
+This programme helps you understand your step-by-step recovery after Anterior Cruciate Ligament (ACL) reconstruction surgery with Dr. Nithin Kumar Bejjanki. Progression through each stage depends on swelling control, full passive knee extension, quadriceps control, and physiotherapy assessment.
+**FAQs:**
+- **How long do I need to wear the knee brace after ACL reconstruction?** Under Dr. Nithin's ACL protocol, the knee brace is worn during sleep and while walking for the first 2 weeks, and you progressively wean off the brace and crutches during Weeks 3-4 as muscular control improves.
+- **When can I return to desk work and driving after ACL surgery?** Patients with desk jobs can generally resume work after 2 weeks. Driving a car or riding a bike is restricted for the first 6 weeks until knee control and strength recover.
+- **When can athletes resume jogging and competitive sports after ACL surgery?** Slow running and jogging typically begin between Weeks 12 and 20 under physiotherapist assessment, with return to training at Week 24 (6 months) once strength reaches 80% with zero pain or swelling.
+
+### Arthroscopic Rotator Cuff Repair Physio Protocol
+URL: https://drnithin.com/rehab/arthroscopic-rotator-cuff-repair-protocol/
+Duration: 12 Weeks - 6 Months
+Category: Shoulder Rehabilitation
+This physiotherapy protocol guides safe healing of repaired rotator cuff tendons after arthroscopic surgery. Tear size (small vs. large tear) determines how early passive range of motion starts, so always follow your surgeon's specific tear-size instructions.
+**FAQs:**
+- **When can I stop wearing the shoulder sling after rotator cuff repair?** Keep your arm in the sling for the first 3 weeks (removing only for prescribed exercises), and discard the shoulder immobilizer between Weeks 3 and 6 once comfortable and cleared during supervised physiotherapy.
+- **When can I lift my arm above shoulder height (90 degrees)?** Forward elevation and abduction beyond shoulder level (above 90 degrees) begin in the 6 to 12 week phase once early tendon healing is established.
+- **Is mild shoulder pain normal around week 6 after rotator cuff repair?** Yes. Expect mild aching or discomfort at the end of 6 weeks as mobility progresses; this pain gradually settles by the 12-week mark.
+
+### Bankart Repair Rehabilitation Protocol
+URL: https://drnithin.com/rehab/bankart-repair-rehab-protocol/
+Duration: 6 Months
+Category: Shoulder Rehabilitation
+Following arthroscopic Bankart repair for shoulder dislocation or labral instability, protecting the anterior or posterior repair from forceful rotation and extension during early healing is critical before progressing to strength, proprioception, and overhead throwing.
+**FAQs:**
+- **Why must external rotation and backward extension be restricted for the first 4 weeks after Bankart repair?** External rotation beyond 0° and extension behind the body place direct tension on the newly anchored anterior labrum and capsule, risking re-stretching before biological healing.
+- **When can I start jogging or road cycling after Bankart shoulder surgery?** In Weeks 6-8, once you are out of the sling and achieve over 80% normal motion, jogging, road cycling, and pool arm resistance exercises can be initiated.
+- **When are throwing and overhead sports allowed after Bankart repair?** Light throwing mechanics start during the 3-6 month stage after your 12-week doctor review, building into full sport-specific programs at 6 months.
+
+### Meniscal Repair Rehabilitation Protocol
+URL: https://drnithin.com/rehab/meniscal-repair-rehab-protocol/
+Duration: 6 Months
+Category: Knee Rehabilitation
+This protocol for rehabilitation after knee meniscus repair surgery provides structured guidelines from maximum protection through controlled activity and return to sports. Progression is individualized based on tear type (peripheral vs. complex tear), surgical repair variables, pain level, and physical examination.
+**FAQs:**
+- **Why is weight bearing different for peripheral vs. complex meniscus tears?** Peripheral tears sit in a vascular zone with stronger healing potential (allowing 25-50% weight bearing early), whereas complex tears experience higher shear stress and require toe-touch crutch protection for the first 4 weeks.
+- **When are deep squats and hamstring curls safe after meniscus repair?** Hamstring curls and deep squatting are avoided early to protect posterior meniscal sutures; light resisted hamstring curls start from Week 9, and deep squatting is permitted at 4 months for peripheral tears.
+- **When can I run and return to pivoting sports after meniscus repair?** Straight-line running begins at 4 months once clinical and isokinetic criteria are met, pivoting/agility starts at 5 months, and gradual return to full sports occurs at 6 months.
+
+### PCL Reconstruction Rehabilitation Protocol
+URL: https://drnithin.com/rehab/pcl-reconstruction-rehabilitation-protocol/
+Duration: 24 Weeks (6 Months)
+Category: Knee Rehabilitation
+Rehabilitation after Posterior Cruciate Ligament (PCL) reconstruction differs critically from ACL rehab: protecting the posterior graft from gravity sag and limiting early knee flexion to 0-30 degrees during the first 2 weeks while wearing the specialized PCL brace for 6 weeks are essential for graft stability.
+**FAQs:**
+- **How long do I have to wear the PCL knee brace and avoid deep bending?** The PCL knee brace must be worn at all times (except bath time) for 6 weeks, and knee flexion is strictly limited to 0-30 degrees during the first 2 weeks before progressing to 0-90 degrees in Weeks 3-6.
+- **Why does PCL rehab restrict knee flexion and hamstring resistance early compared to ACL rehab?** Hamstring contraction pulls the shinbone backward, stressing a healing PCL graft; protecting flexion to 0-30° initially and emphasizing quadriceps activation shields the graft.
+- **When can I wean off crutches and begin running after PCL reconstruction?** One crutch is weaned between Weeks 3-6, both crutches and the brace come off between Weeks 6-12, slow running starts in Weeks 12-20, and return to sport training occurs at Week 24 (6 months) after passing strength checks.
 
 ---
 

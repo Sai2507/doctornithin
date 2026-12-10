@@ -330,6 +330,41 @@
              </ul>
           </div></div><!-- MEGA_MENU_END --></div>
           </li>
+          <li class="nav-dropdown-wrap" id="rehabDropdownWrap">
+            <a
+              href="/rehab/"
+              class="nav-link-btn"
+              data-nav="rehab"
+              aria-expanded="false"
+              onclick="return spaNav(event, 'rehab')"
+            >
+              Rehab
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </a>
+            <div class="small-dropdown-panel" id="rehabDropdownPanel" style="min-width: 265px;"><!-- REHAB_MENU_START -->
+      <a href="/rehab/" class="small-dropdown-item" style="font-weight:700; color: var(--teal)" onclick="closeAllDropdowns(); return spaNav(event, 'rehab');">
+        All Rehab Protocols (5)
+      </a>
+      
+          <a href="/rehab/acl-reconstruction-protocol/" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', 0);">
+            ACL Reconstruction Protocol
+          </a>
+          <a href="/rehab/arthroscopic-rotator-cuff-repair-protocol/" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', 1);">
+            Arthroscopic Rotator Cuff Repair
+          </a>
+          <a href="/rehab/bankart-repair-rehab-protocol/" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', 2);">
+            Bankart Repair Rehab Protocol
+          </a>
+          <a href="/rehab/meniscal-repair-rehab-protocol/" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', 3);">
+            Meniscal Repair Rehab Protocol
+          </a>
+          <a href="/rehab/pcl-reconstruction-rehabilitation-protocol/" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', 4);">
+            PCL Reconstruction Rehab Protocol
+          </a>
+    <!-- REHAB_MENU_END --></div>
+          </li>
           <li>
             <a href="/blogs/" class="nav-link-btn" data-nav="blogs" onclick="return spaNav(event, 'blogs')">
               Blogs
@@ -590,6 +625,9 @@
               <a href="/conditions/" onclick="return spaNav(event, 'conditions')">&#9656; Conditions</a>
             </li>
             <li>
+              <a href="/rehab/" onclick="return spaNav(event, 'rehab')">&#9656; Rehab</a>
+            </li>
+            <li>
               <a href="/gallery/" onclick="return spaNav(event, 'gallery')">&#9656; Gallery</a>
             </li>
             <li>
@@ -763,6 +801,8 @@
       let currentConditionTab = "symptomsTab";
       let currentConditionFilter = "All";
       let currentConditionQuery = "";
+      let currentRehabFilter = "All";
+      let currentRehabIdx = 0;
       let currentBlogIdx = 0;
       let currentReviewOffset = 0;
       let expandedReviews = {};
@@ -784,6 +824,13 @@
         }
       }
 
+      function buildRehabMenu() {
+        const panel = document.getElementById("rehabDropdownPanel");
+        if (panel && !panel.children.length) {
+          panel.innerHTML = R.renderRehabDropdownHtml(DB);
+        }
+      }
+
       function buildMobileDrawer() {
         const container = document.getElementById("mobileDrawerLinks");
         if (container) {
@@ -794,6 +841,7 @@
       function toggleMobileSubmenu(which) {
         const subMap = {
           conditions: { subId: "mobileSubConditions", btnId: "mobileConditionsToggleBtn" },
+          rehab: { subId: "mobileSubRehab", btnId: "mobileRehabToggleBtn" },
           gallery: { subId: "mobileSubGallery", btnId: "mobileGalleryToggleBtn" }
         };
         const target = subMap[which];
@@ -878,7 +926,7 @@
         }
       }
 
-      ["conditionsDropdownWrap", "galleryDropdownWrap"].forEach((id) => {
+      ["conditionsDropdownWrap", "rehabDropdownWrap", "galleryDropdownWrap"].forEach((id) => {
         const el = document.getElementById(id);
         let closeTimer = null;
         if (!el) return;
@@ -909,6 +957,7 @@
             (target === "home" && currentView === "home") ||
             (target === "about" && currentView === "about") ||
             (target === "conditions" && (currentView === "conditions" || currentView === "condition")) ||
+            (target === "rehab" && (currentView === "rehab" || currentView === "rehabDetail")) ||
             (target === "blogs" && (currentView === "blogs" || currentView === "blog")) ||
             (target === "gallery" && (currentView === "gallery" || currentView === "videos")) ||
             (target === "contact" && currentView === "contact");
@@ -921,9 +970,15 @@
         if (el && val) el.setAttribute(attr, val);
       }
 
+      function currentViewParam() {
+        if (currentView === "condition") return currentConditionId;
+        if (currentView === "rehabDetail") return currentRehabIdx;
+        if (currentView === "blog") return currentBlogIdx;
+        return null;
+      }
+
       function updateHeadSeoAndAnalytics(isInitialLoad) {
-        const param = currentView === "condition" ? currentConditionId : currentView === "blog" ? currentBlogIdx : null;
-        const meta = R.getPageSeoMeta(currentView, param, DB);
+        const meta = R.getPageSeoMeta(currentView, currentViewParam(), DB);
         document.title = meta.title;
         setMetaAttr('meta[name="description"]', "content", meta.description);
         setMetaAttr('meta[name="keywords"]', "content", meta.keywords);
@@ -966,6 +1021,14 @@
           currentConditionId = param || DB.conditions[0].id;
           currentConditionTab = "symptomsTab";
           nextPath = R.routeFor("condition", currentConditionId, DB);
+        } else if (view === "rehabDetail") {
+          const rList = DB.rehab || [];
+          if (typeof param === "string" && isNaN(Number(param))) {
+            currentRehabIdx = Math.max(0, rList.findIndex((r) => r.id === param));
+          } else {
+            currentRehabIdx = Math.max(0, Math.min(rList.length - 1, Number(param) || 0));
+          }
+          nextPath = R.routeFor("rehabDetail", currentRehabIdx, DB);
         } else if (view === "blog") {
           if (typeof param === "string" && isNaN(Number(param))) {
             currentBlogIdx = Math.max(0, DB.blogs.findIndex((b) => b.id === param));
@@ -1001,12 +1064,18 @@
           if (hash.startsWith("condition/")) {
             return { view: "condition", condId: hash.slice("condition/".length) };
           }
+          if (hash.startsWith("rehab/")) {
+            const raw = hash.slice("rehab/".length);
+            const rList = DB.rehab || [];
+            const idx = isNaN(Number(raw)) ? Math.max(0, rList.findIndex((r) => r.id === raw)) : Number(raw) || 0;
+            return { view: "rehabDetail", rehabIdx: idx };
+          }
           if (hash.startsWith("blog/")) {
             const raw = hash.slice("blog/".length);
             const idx = isNaN(Number(raw)) ? Math.max(0, DB.blogs.findIndex((b) => b.id === raw)) : Number(raw) || 0;
             return { view: "blog", blogIdx: idx };
           }
-          if (["home", "about", "conditions", "blogs", "gallery", "videos", "contact"].includes(hash)) {
+          if (["home", "about", "conditions", "rehab", "blogs", "gallery", "videos", "contact"].includes(hash)) {
             return { view: hash };
           }
         }
@@ -1016,10 +1085,19 @@
         if (p === "/") return { view: "home" };
         if (p.endsWith("/about") || p.endsWith("/about-us")) return { view: "about" };
         if (p.endsWith("/conditions")) return { view: "conditions" };
+        if (p.endsWith("/rehab")) return { view: "rehab" };
         if (p.endsWith("/blogs")) return { view: "blogs" };
         if (p.endsWith("/gallery")) return { view: "gallery" };
         if (p.endsWith("/videos")) return { view: "videos" };
         if (p.endsWith("/contact") || p.endsWith("/contact-us")) return { view: "contact" };
+        const rehabMatch = p.match(/\/rehab\/([^/]+)$/);
+        if (rehabMatch) {
+          const slug = rehabMatch[1];
+          const rList = DB.rehab || [];
+          const idx = rList.findIndex((r, i) => R.getRehabSlug(r, i) === slug);
+          if (idx >= 0) return { view: "rehabDetail", rehabIdx: idx };
+          return { view: "rehab" };
+        }
         const blogMatch = p.match(/\/blogs\/([^/]+)$/);
         if (blogMatch) {
           const slug = blogMatch[1];
@@ -1039,11 +1117,11 @@
         const st = resolveStateFromLocation();
         currentView = st.view;
         if (st.condId) currentConditionId = st.condId;
+        if (typeof st.rehabIdx === "number") currentRehabIdx = st.rehabIdx;
         if (typeof st.blogIdx === "number") currentBlogIdx = st.blogIdx;
 
         const root = document.getElementById("appView");
-        const param = currentView === "condition" ? currentConditionId : currentView === "blog" ? currentBlogIdx : null;
-        const expectedRoute = R.routeFor(currentView, param, DB);
+        const expectedRoute = R.routeFor(currentView, currentViewParam(), DB);
         const alreadyPrerendered = isInitialLoad && root && root.dataset.route === expectedRoute && root.children.length > 0;
 
         if (alreadyPrerendered) {
@@ -1057,6 +1135,11 @@
 
       function setConditionFilter(cat) {
         currentConditionFilter = cat;
+        renderCurrentView();
+      }
+
+      function setRehabFilter(cat) {
+        currentRehabFilter = cat;
         renderCurrentView();
       }
 
@@ -1613,6 +1696,10 @@
           root.innerHTML = R.renderConditionsView(DB, { filter: currentConditionFilter, query: currentConditionQuery });
         } else if (currentView === "condition") {
           root.innerHTML = R.renderConditionDetailView(DB, currentConditionId, currentConditionTab);
+        } else if (currentView === "rehab") {
+          root.innerHTML = R.renderRehabView(DB, { filter: currentRehabFilter });
+        } else if (currentView === "rehabDetail") {
+          root.innerHTML = R.renderSingleRehabView(DB, currentRehabIdx);
         } else if (currentView === "blogs") {
           root.innerHTML = R.renderBlogsView(DB);
         } else if (currentView === "blog") {
@@ -1627,8 +1714,7 @@
         } else {
           root.innerHTML = R.renderHomeView(DB, { currentReviewOffset, expandedReviews });
         }
-        const param = currentView === "condition" ? currentConditionId : currentView === "blog" ? currentBlogIdx : null;
-        root.dataset.route = R.routeFor(currentView, param, DB);
+        root.dataset.route = R.routeFor(currentView, currentViewParam(), DB);
         hydrateCurrentView();
       }
 
@@ -1693,6 +1779,7 @@
       });
 
       buildMegaMenu();
+      buildRehabMenu();
       buildMobileDrawer();
       syncFromLocation(true);
     </script>

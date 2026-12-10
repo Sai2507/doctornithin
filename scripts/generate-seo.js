@@ -13,7 +13,7 @@ const DB = windowObj.SITE_DB;
 if (!DB) throw new Error("Failed to load SITE_DB from site-data.js");
 
 const siteUrl = R.getSiteUrl(DB);
-const todayISO = "2026-12-01";
+const todayISO = "2026-12-10";
 const templateHtml = fs.readFileSync(templatePath, "utf8");
 
 function xmlEsc(str) {
@@ -69,6 +69,7 @@ function replaceMarkerBlock(html, startMarker, endMarker, replacement) {
 }
 
 const megaMenuHtml = `<!-- MEGA_MENU_START -->${R.renderMegaMenuColsHtml(DB)}<!-- MEGA_MENU_END -->`;
+const rehabMenuHtml = `<!-- REHAB_MENU_START -->${R.renderRehabDropdownHtml(DB)}<!-- REHAB_MENU_END -->`;
 
 function getPrefixForDir(outRelDir) {
   if (!outRelDir) return "";
@@ -92,6 +93,7 @@ function renderPageDocument(view, param, bodyHtml, prefix) {
   let doc = templateHtml;
   doc = replaceMarkerBlock(doc, "<!-- SEO_HEAD_START -->", "<!-- SEO_HEAD_END -->", buildSeoHeadHtml(meta));
   doc = replaceMarkerBlock(doc, "<!-- MEGA_MENU_START -->", "<!-- MEGA_MENU_END -->", megaMenuHtml);
+  doc = replaceMarkerBlock(doc, "<!-- REHAB_MENU_START -->", "<!-- REHAB_MENU_END -->", rehabMenuHtml);
   doc = applyPrefixToShell(doc, prefix);
   doc = doc.replace(/<main id="appView"[^>]*>/, `<main id="appView" data-route="${R.esc(meta.routePath)}">`);
   doc = replaceMarkerBlock(
@@ -115,10 +117,11 @@ function writeRoutePage(outRelDir, view, param, renderFn) {
   return meta;
 }
 
-// 1. Generate Home + Core Pages + 26 Condition Pages + 12 Blog Pages
+// 1. Generate Home + Core Pages + 26 Condition Pages + Rehab Pages + 12 Blog Pages
 writeRoutePage("", "home", null, (bp) => R.renderHomeView(DB, { currentReviewOffset: 0, expandedReviews: {}, basePrefix: bp }));
 writeRoutePage("about-us", "about", null, (bp) => R.renderAboutView(DB, { basePrefix: bp }));
 writeRoutePage("conditions", "conditions", null, (bp) => R.renderConditionsView(DB, { filter: "All", query: "", basePrefix: bp }));
+writeRoutePage("rehab", "rehab", null, (bp) => R.renderRehabView(DB, { filter: "All", basePrefix: bp }));
 writeRoutePage("blogs", "blogs", null, (bp) => R.renderBlogsView(DB, { basePrefix: bp }));
 writeRoutePage("gallery", "gallery", null, (bp) => R.renderGalleryView(DB, "All", { basePrefix: bp }));
 writeRoutePage("videos", "videos", null, (bp) => R.renderVideosView(DB, { basePrefix: bp }));
@@ -126,6 +129,13 @@ writeRoutePage("contact-us", "contact", null, (bp) => R.renderContactView(DB, { 
 
 for (const cond of DB.conditions) {
   writeRoutePage(cond.id, "condition", cond.id, (bp) => R.renderConditionDetailView(DB, cond.id, "symptomsTab", { basePrefix: bp }));
+}
+
+const rehabList = DB.rehab || [];
+for (let i = 0; i < rehabList.length; i++) {
+  const r = rehabList[i];
+  const slug = R.getRehabSlug(r, i);
+  writeRoutePage(path.join("rehab", slug), "rehabDetail", i, (bp) => R.renderSingleRehabView(DB, i, { basePrefix: bp }));
 }
 
 for (let i = 0; i < DB.blogs.length; i++) {
@@ -182,6 +192,7 @@ Allow: /
 Sitemap: ${siteUrl}/sitemap.xml
 Sitemap: ${siteUrl}/sitemap-pages.xml
 Sitemap: ${siteUrl}/sitemap-conditions.xml
+Sitemap: ${siteUrl}/sitemap-rehab.xml
 Sitemap: ${siteUrl}/sitemap-blogs.xml
 `;
 fs.writeFileSync(path.join(rootDir, "robots.txt"), robotsTxt, "utf8");
@@ -207,6 +218,7 @@ const llmsTxt = `# Dr. Nithin Kumar Bejjanki — Orthopaedic, Arthroscopy & Spor
 - [Home](${siteUrl}/): Overview of Dr. Nithin Kumar Bejjanki, services, patient reviews, and KIMS Hospital Kondapur appointments.
 - [About Us](${siteUrl}/about-us/): UK fellowships, surgical qualifications, former national lawn tennis background, and teaching roles.
 - [Conditions & Treatments](${siteUrl}/conditions/): Complete index of 26 knee, shoulder, ankle, elbow, sports injury, and robotic orthopaedic procedures.
+- [Rehabilitation Protocols](${siteUrl}/rehab/): Step-by-step post-surgery physiotherapy & recovery timelines for ACL, PCL, meniscus, rotator cuff & Bankart repairs.
 - [Orthopaedic Blogs & Patient Guides](${siteUrl}/blogs/): Evidence-based recovery guides tailored for Hyderabad patients and athletes.
 - [Clinical Gallery](${siteUrl}/gallery/): Hospital facilities, surgical setups, conferences, and athlete consultations.
 - [Educational Videos](${siteUrl}/videos/): Interviews and clinical procedure guides.
@@ -215,6 +227,11 @@ const llmsTxt = `# Dr. Nithin Kumar Bejjanki — Orthopaedic, Arthroscopy & Spor
 ## Specialized Conditions & Procedures (26)
 ${DB.conditions
   .map((c) => `- [${c.title}](${siteUrl}/${c.id}/): ${c.tagline}`)
+  .join("\n")}
+
+## Post-Surgery Rehabilitation Protocols (${rehabList.length})
+${rehabList
+  .map((r, i) => `- [${r.title}](${siteUrl}/rehab/${R.getRehabSlug(r, i)}/): ${r.metaDescription || r.excerpt}`)
   .join("\n")}
 
 ## Patient Guides & Hyderabad Local Articles (${DB.blogs.length})
@@ -239,6 +256,20 @@ ${DB.conditions
       ? "\n**FAQs:**\n" + faqs.map((f) => `- **${f.q}** ${f.a}`).join("\n")
       : "";
     return `### ${c.title}\nURL: ${siteUrl}/${c.id}/\nCategory: ${c.category}\n${c.overview}${faqBlock}`;
+  })
+  .join("\n\n")}
+
+---
+
+## Detailed Rehab Protocol Summaries & FAQs
+${rehabList
+  .map((r, i) => {
+    const slug = R.getRehabSlug(r, i);
+    const faqBlock =
+      r.faqs && r.faqs.length
+        ? "\n**FAQs:**\n" + r.faqs.map((f) => `- **${f.q}** ${f.a}`).join("\n")
+        : "";
+    return `### ${r.title}\nURL: ${siteUrl}/rehab/${slug}/\nDuration: ${r.duration}\nCategory: ${r.category}\n${r.overview || r.excerpt}${faqBlock}`;
   })
   .join("\n\n")}
 
@@ -312,6 +343,12 @@ const pagesSitemap = renderUrlSetXml([
     priority: "0.95"
   },
   {
+    loc: `${siteUrl}/rehab/`,
+    lastmod: todayISO,
+    changefreq: "weekly",
+    priority: "0.95"
+  },
+  {
     loc: `${siteUrl}/blogs/`,
     lastmod: todayISO,
     changefreq: "weekly",
@@ -352,6 +389,21 @@ const conditionsSitemap = renderUrlSetXml(
   }))
 );
 
+const rehabSitemap = renderUrlSetXml(
+  rehabList.map((r, i) => ({
+    loc: `${siteUrl}/rehab/${R.getRehabSlug(r, i)}/`,
+    lastmod: r.dateISO || todayISO,
+    changefreq: "monthly",
+    priority: "0.9",
+    images: [
+      {
+        loc: R.absoluteAssetUrl(r.image, siteUrl),
+        title: r.title
+      }
+    ]
+  }))
+);
+
 const blogsSitemap = renderUrlSetXml(
   DB.blogs.map((b, i) => ({
     loc: `${siteUrl}/blogs/${R.getBlogSlug(b, i)}/`,
@@ -378,6 +430,10 @@ const sitemapIndex = `<?xml version="1.0" encoding="UTF-8"?>
     <lastmod>${todayISO}</lastmod>
   </sitemap>
   <sitemap>
+    <loc>${siteUrl}/sitemap-rehab.xml</loc>
+    <lastmod>${todayISO}</lastmod>
+  </sitemap>
+  <sitemap>
     <loc>${siteUrl}/sitemap-blogs.xml</loc>
     <lastmod>${todayISO}</lastmod>
   </sitemap>
@@ -387,8 +443,9 @@ const sitemapIndex = `<?xml version="1.0" encoding="UTF-8"?>
 fs.writeFileSync(path.join(rootDir, "sitemap.xml"), sitemapIndex, "utf8");
 fs.writeFileSync(path.join(rootDir, "sitemap-pages.xml"), pagesSitemap, "utf8");
 fs.writeFileSync(path.join(rootDir, "sitemap-conditions.xml"), conditionsSitemap, "utf8");
+fs.writeFileSync(path.join(rootDir, "sitemap-rehab.xml"), rehabSitemap, "utf8");
 fs.writeFileSync(path.join(rootDir, "sitemap-blogs.xml"), blogsSitemap, "utf8");
 
 console.log(
-  `Generated SEO/AEO assets: 1 home + 6 core pages + ${DB.conditions.length} condition pages + ${DB.blogs.length} blog pages + robots.txt + llms.txt + llms-full.txt + 4 XML sitemaps.`
+  `Generated SEO/AEO assets: 1 home + 7 core pages + ${DB.conditions.length} condition pages + ${rehabList.length} rehab pages + ${DB.blogs.length} blog pages + robots.txt + llms.txt + llms-full.txt + 5 XML sitemaps.`
 );

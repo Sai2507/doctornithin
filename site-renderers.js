@@ -53,6 +53,11 @@
     return "post-" + (Number(idx) || 0);
   }
 
+  function getRehabSlug(item, idx) {
+    if (item && item.id) return item.id;
+    return "protocol-" + (Number(idx) || 0);
+  }
+
   function routeFor(view, param, DB) {
     switch (view) {
       case "about":
@@ -62,6 +67,18 @@
       case "condition": {
         const condId = param || (DB && DB.conditions && DB.conditions[0] && DB.conditions[0].id) || "acl-repair-reconstruction";
         return "/" + condId + "/";
+      }
+      case "rehab":
+        return "/rehab/";
+      case "rehabDetail": {
+        const list = (DB && DB.rehab) || [];
+        let item = null;
+        if (typeof param === "string" && isNaN(Number(param))) {
+          item = list.find((x) => x.id === param) || list[0];
+        } else {
+          item = list[Number(param) || 0] || list[0];
+        }
+        return "/rehab/" + getRehabSlug(item, 0) + "/";
       }
       case "blogs":
         return "/blogs/";
@@ -364,6 +381,102 @@
       };
     }
 
+    if (view === "rehab") {
+      const routePath = "/rehab/";
+      const breadcrumbs = [
+        { name: "Home", path: "/" },
+        { name: "Rehabilitation Protocols", path: routePath }
+      ];
+      return {
+        title: "Post-Surgery Rehabilitation Protocols | Knee & Shoulder Rehab — Dr. Nithin Bejjanki",
+        description:
+          "Phase-by-phase post-operative physiotherapy and rehabilitation protocols for ACL reconstruction, PCL reconstruction, meniscal repair, rotator cuff repair, and Bankart repair at KIMS Hospital, Kondapur, Hyderabad.",
+        keywords:
+          "ACL rehab protocol Hyderabad, PCL rehab protocol Kondapur, meniscus repair physiotherapy, rotator cuff repair physio protocol, Bankart repair rehab, Dr Nithin Kumar Bejjanki",
+        canonicalUrl: siteUrl + routePath,
+        ogType: "website",
+        image: absoluteAssetUrl("assets/images/banner-runner.webp", siteUrl),
+        routePath,
+        breadcrumbs,
+        schemaGraph: [
+          website,
+          physician,
+          clinic,
+          {
+            "@type": "CollectionPage",
+            "@id": siteUrl + routePath,
+            url: siteUrl + routePath,
+            name: "Orthopaedic Rehabilitation Protocols — Dr. Nithin Kumar Bejjanki",
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: (DB.rehab || []).map((r, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: r.title,
+                url: siteUrl + "/rehab/" + getRehabSlug(r, i) + "/"
+              }))
+            }
+          },
+          makeBreadcrumbSchema(breadcrumbs, siteUrl)
+        ]
+      };
+    }
+
+    if (view === "rehabDetail") {
+      const list = DB.rehab || [];
+      let idx = 0;
+      if (typeof param === "string" && isNaN(Number(param))) {
+        idx = Math.max(0, list.findIndex((x) => x.id === param));
+      } else {
+        idx = Math.max(0, Math.min(list.length - 1, Number(param) || 0));
+      }
+      const r = list[idx] || list[0];
+      const slug = getRehabSlug(r, idx);
+      const routePath = "/rehab/" + slug + "/";
+      const breadcrumbs = [
+        { name: "Home", path: "/" },
+        { name: "Rehab", path: "/rehab/" },
+        { name: r.title, path: routePath }
+      ];
+      const imgAbs = absoluteAssetUrl(r.image, siteUrl);
+      const faqSchema = makeFaqSchema(r.faqs);
+      const graph = [
+        website,
+        physician,
+        clinic,
+        {
+          "@type": "MedicalWebPage",
+          "@id": siteUrl + routePath + "#protocol",
+          mainEntityOfPage: { "@type": "WebPage", "@id": siteUrl + routePath },
+          name: r.title,
+          description: r.metaDescription || r.excerpt,
+          primaryImageOfPage: imgAbs,
+          datePublished: r.dateISO || "2026-12-10",
+          dateModified: r.dateISO || "2026-12-10",
+          author: { "@id": siteUrl + "/#physician" },
+          publisher: { "@id": siteUrl + "/#clinic" },
+          about: {
+            "@type": "MedicalTherapy",
+            name: r.title,
+            description: r.overview || r.excerpt
+          }
+        },
+        makeBreadcrumbSchema(breadcrumbs, siteUrl)
+      ];
+      if (faqSchema) graph.push(faqSchema);
+      return {
+        title: r.metaTitle || `${r.title} | Dr. Nithin Kumar Bejjanki, Hyderabad`,
+        description: r.metaDescription || r.excerpt,
+        keywords: r.keywords || `${r.title}, orthopaedic physiotherapy Hyderabad, KIMS Kondapur`,
+        canonicalUrl: siteUrl + routePath,
+        ogType: "article",
+        image: imgAbs,
+        routePath,
+        breadcrumbs,
+        schemaGraph: graph
+      };
+    }
+
     if (view === "blogs") {
       const routePath = "/blogs/";
       const breadcrumbs = [
@@ -644,12 +757,38 @@
     return `<div class="mega-menu-grid">${colsHtml}</div>`;
   }
 
+  function renderRehabDropdownHtml(DB) {
+    const items = (DB.rehab || [])
+      .map(
+        (r, i) => `
+          <a href="${esc(routeFor("rehabDetail", r.id, DB))}" class="small-dropdown-item" onclick="closeAllDropdowns(); return spaNav(event, 'rehabDetail', ${i});">
+            ${esc(r.shortTitle || r.title)}
+          </a>`
+      )
+      .join("");
+    return `
+      <a href="/rehab/" class="small-dropdown-item" style="font-weight:700; color: var(--teal)" onclick="closeAllDropdowns(); return spaNav(event, 'rehab');">
+        All Rehab Protocols (${(DB.rehab || []).length})
+      </a>
+      ${items}
+    `;
+  }
+
   function renderMobileDrawerLinksHtml(DB) {
     const conditionLinks = (DB.conditions || [])
       .map(
         (c) => `
           <a href="${esc(routeFor("condition", c.id, DB))}" class="drawer-sub-item" onclick="closeMobileDrawer(); return spaNav(event, 'condition', '${esc(c.id)}');">
             ${esc(c.title)}
+          </a>`
+      )
+      .join("");
+
+    const rehabLinks = (DB.rehab || [])
+      .map(
+        (r, i) => `
+          <a href="${esc(routeFor("rehabDetail", r.id, DB))}" class="drawer-sub-item" onclick="closeMobileDrawer(); return spaNav(event, 'rehabDetail', ${i});">
+            ${esc(r.shortTitle || r.title)}
           </a>`
       )
       .join("");
@@ -671,6 +810,22 @@
                 View All ${(DB.conditions || []).length} Conditions &rarr;
               </a>
               ${conditionLinks}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <button type="button" id="mobileRehabToggleBtn" class="drawer-link-btn" aria-expanded="false" onclick="toggleMobileSubmenu('rehab')">
+          <span>Rehab (${(DB.rehab || []).length})</span>
+          ${chevronSvg}
+        </button>
+        <div class="drawer-accordion" id="mobileSubRehab">
+          <div class="drawer-accordion-inner">
+            <div class="drawer-sub-conditions">
+              <a href="/rehab/" class="drawer-sub-item" style="font-weight:700; color: var(--teal)" onclick="closeMobileDrawer(); return spaNav(event, 'rehab');">
+                View All ${(DB.rehab || []).length} Rehab Protocols &rarr;
+              </a>
+              ${rehabLinks}
             </div>
           </div>
         </div>
@@ -1367,6 +1522,213 @@
     `;
   }
 
+  function renderRehabView(DB, state) {
+    const bp = state && state.basePrefix;
+    const filter = (state && state.filter) || "All";
+    const list = DB.rehab || [];
+    const categories = ["All", ...new Set(list.map((r) => r.category))];
+    const filtered = list.filter((r) => filter === "All" || r.category === filter);
+
+    const pillsHtml = categories
+      .map(
+        (cat) => `
+          <button
+            type="button"
+            class="filter-pill-btn ${filter === cat ? "active" : ""}"
+            onclick="setRehabFilter('${esc(cat)}')"
+          >
+            ${cat === "All" ? `All Rehab Protocols (${list.length})` : esc(cat)}
+          </button>`
+      )
+      .join("");
+
+    const cardsHtml = filtered
+      .map((r, i) => {
+        const origIdx = list.indexOf(r);
+        const href = routeFor("rehabDetail", r.id, DB);
+        return `
+          <article class="blog-card" data-reveal="up" style="--reveal-delay:${(i % 3) * 70}ms">
+            <img src="${esc(assetUrl(r.image, bp))}" alt="${esc(r.title)}" loading="lazy" decoding="async" />
+            <div class="blog-card-body">
+              <div class="blog-card-meta">${esc(r.category)} &bull; ${esc(r.duration)}</div>
+              <h3><a href="${esc(href)}" onclick="return spaNav(event, 'rehabDetail', ${origIdx})">${esc(r.title)}</a></h3>
+              <p>${esc(r.excerpt)}</p>
+              <a href="${esc(href)}" class="blog-read-btn" onclick="return spaNav(event, 'rehabDetail', ${origIdx})">
+                View Protocol
+              </a>
+            </div>
+          </article>`;
+      })
+      .join("");
+
+    return `
+      <section class="subpage-banner" style="background-image: url('${esc(assetUrl("assets/images/banner-runner.webp", bp))}')">
+        <div class="subpage-banner-inner centered" data-reveal="up">
+          <h1>Rehabilitation Protocols</h1>
+          <div class="subpage-breadcrumb" style="justify-content: center">
+            <a href="/" onclick="return spaNav(event, 'home')">Home</a>
+            <span>&rsaquo;</span>
+            <span>Rehab</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="conditions-controls-bar" data-reveal="up" style="justify-content:center;">
+        <div class="condition-filter-pills">${pillsHtml}</div>
+      </div>
+
+      <section class="blogs-grid-wrap">${cardsHtml}</section>
+    `;
+  }
+
+  function renderSingleRehabView(DB, rehabParam, options) {
+    const bp = options && options.basePrefix;
+    const list = DB.rehab || [];
+    let idx = 0;
+    if (typeof rehabParam === "string" && isNaN(Number(rehabParam))) {
+      idx = Math.max(0, list.findIndex((x) => x.id === rehabParam));
+    } else {
+      idx = Math.max(0, Math.min(list.length - 1, Number(rehabParam) || 0));
+    }
+    const r = list[idx] || list[0];
+
+    const generalHtml = r.generalConsiderations
+      ? `<section class="rehab-principles-box" data-reveal="up">
+           <h2>${esc(r.generalConsiderations.heading || "General Considerations")}</h2>
+           ${(r.generalConsiderations.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("")}
+           ${
+             r.generalConsiderations.items && r.generalConsiderations.items.length
+               ? `<ul>${r.generalConsiderations.items.map((it) => `<li>${esc(it)}</li>`).join("")}</ul>`
+               : ""
+           }
+         </section>`
+      : "";
+
+    const phasesHtml = (r.phases || [])
+      .map((ph) => {
+        const goalsHtml =
+          ph.goals && ph.goals.length
+            ? `<div class="rehab-goals-box">
+                 <strong>Phase Goals</strong>
+                 <ul>${ph.goals.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>
+               </div>`
+            : "";
+
+        const groupsHtml = (ph.groups || [])
+          .map(
+            (grp) => `
+              <div class="rehab-group-block">
+                <h3>${esc(grp.label)}</h3>
+                <ul>${(grp.items || []).map((li) => `<li>${esc(li)}</li>`).join("")}</ul>
+              </div>`
+          )
+          .join("");
+
+        return `
+          <section class="rehab-phase-card" data-reveal="up">
+            <div class="rehab-phase-header">
+              <span class="rehab-phase-badge">${esc(ph.timeframe)}</span>
+              <h2>${esc(ph.title)}</h2>
+            </div>
+            ${goalsHtml}
+            ${groupsHtml}
+          </section>`;
+      })
+      .join("");
+
+    const faqsHtml =
+      r.faqs && r.faqs.length
+        ? `<section class="blog-faq-section" data-reveal="up">
+             <h2>Frequently Asked Questions</h2>
+             <div class="aeo-faq-list">
+               ${r.faqs
+                 .map(
+                   (f, i) => `
+                   <details class="aeo-faq-item" ${i === 0 ? "open" : ""}>
+                     <summary class="aeo-faq-q">${esc(f.q)}</summary>
+                     <div class="aeo-faq-a">${esc(f.a)}</div>
+                   </details>`
+                 )
+                 .join("")}
+             </div>
+           </section>`
+        : "";
+
+    const relatedCond = r.relatedConditionId
+      ? (DB.conditions || []).find((c) => c.id === r.relatedConditionId)
+      : null;
+
+    const otherProtocols = list
+      .map((item, i) => ({ item, i }))
+      .filter((x) => x.i !== idx)
+      .slice(0, 3);
+    const otherHtml = otherProtocols.length
+      ? `<section class="blog-related-wrap" data-reveal="up">
+           <h2 style="text-align:center; color:var(--navy); margin-bottom:24px;">Other Rehabilitation Protocols</h2>
+           <div class="blogs-grid-wrap" style="margin:0 auto 48px;">
+             ${otherProtocols
+               .map(({ item, i }) => {
+                 const href = routeFor("rehabDetail", item.id, DB);
+                 return `
+                   <article class="blog-card is-revealed">
+                     <img src="${esc(assetUrl(item.image, bp))}" alt="${esc(item.title)}" loading="lazy" decoding="async" />
+                     <div class="blog-card-body">
+                       <div class="blog-card-meta">${esc(item.category)} &bull; ${esc(item.duration)}</div>
+                       <h3><a href="${esc(href)}" onclick="return spaNav(event, 'rehabDetail', ${i})">${esc(item.title)}</a></h3>
+                       <a href="${esc(href)}" class="blog-read-btn" onclick="return spaNav(event, 'rehabDetail', ${i})">View Protocol</a>
+                     </div>
+                   </article>`;
+               })
+               .join("")}
+           </div>
+         </section>`
+      : "";
+
+    return `
+      <section class="subpage-banner" style="background-image: url('${esc(assetUrl("assets/images/banner-runner.webp", bp))}')">
+        <div class="subpage-banner-inner centered" data-reveal="up">
+          <h1>${esc(r.title)}</h1>
+          <div class="subpage-breadcrumb" style="justify-content: center">
+            <a href="/" onclick="return spaNav(event, 'home')">Home</a>
+            <span>&rsaquo;</span>
+            <a href="/rehab/" onclick="return spaNav(event, 'rehab')">Rehab</a>
+          </div>
+        </div>
+      </section>
+
+      <article class="blog-article-container" data-reveal="up">
+        <img src="${esc(assetUrl(r.image, bp))}" alt="${esc(r.title)}" class="blog-article-hero-img" decoding="async" />
+        <div class="rehab-meta-actions">
+          <div style="font-size: 13.5px; color: var(--teal); font-weight: 700;">
+            ${esc(r.category)} &bull; Timeline: ${esc(r.duration)} &bull; Joint Clinic — Dr. Nithin
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            ${
+              relatedCond
+                ? `<a href="${esc(routeFor("condition", relatedCond.id, DB))}" class="rehab-cond-pill" onclick="return spaNav(event, 'condition', '${esc(relatedCond.id)}')">Procedure Info: ${esc(relatedCond.title)} &rarr;</a>`
+                : ""
+            }
+            <button type="button" class="rehab-print-btn" onclick="window.print()">Print Protocol</button>
+          </div>
+        </div>
+        <div class="blog-author-box">
+          <strong>Clinical Rehabilitation Guideline By:</strong> ${esc(r.author || "Dr. Nithin Kumar Bejjanki, MRCS (UK), FRCS (Tr & Ortho)")} &bull; KIMS Hospital, Kondapur, Hyderabad. Progression must be guided by your orthopaedic surgeon and physiotherapist based on healing, pain, and clinical assessment.
+        </div>
+        <p style="font-size: 16.5px; font-weight: 500; color: #1e293b">${esc(r.overview || r.excerpt)}</p>
+        ${generalHtml}
+        <div class="rehab-phases-list">${phasesHtml}</div>
+        ${faqsHtml}
+        <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="/rehab/" class="btn-teal-pill" onclick="return spaNav(event, 'rehab')">&larr; All Rehab Protocols</a>
+          <button type="button" class="btn-hero-outline" style="color: var(--teal); border-color: var(--teal); background: #fff" onclick="openBookingModal('${esc(r.title)}')">
+            Book Physio / Follow-Up at KIMS Kondapur
+          </button>
+        </div>
+      </article>
+      ${otherHtml}
+    `;
+  }
+
   function renderBlogsView(DB, options) {
     const bp = options && options.basePrefix;
     const blogs = DB.blogs || [];
@@ -1700,10 +2062,12 @@
     absoluteAssetUrl,
     getSiteUrl,
     getBlogSlug,
+    getRehabSlug,
     routeFor,
     parseConditionFaqs,
     getPageSeoMeta,
     renderMegaMenuColsHtml,
+    renderRehabDropdownHtml,
     renderMobileDrawerLinksHtml,
     renderStatsBarHtml,
     renderHospitalHighlightHtml,
@@ -1713,6 +2077,8 @@
     renderAboutView,
     renderConditionsView,
     renderConditionDetailView,
+    renderRehabView,
+    renderSingleRehabView,
     renderBlogsView,
     renderSingleBlogView,
     renderGalleryView,

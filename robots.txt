@@ -45,4 +45,5 @@ Allow: /
 Sitemap: https://drnithin.com/sitemap.xml
 Sitemap: https://drnithin.com/sitemap-pages.xml
 Sitemap: https://drnithin.com/sitemap-conditions.xml
+Sitemap: https://drnithin.com/sitemap-rehab.xml
 Sitemap: https://drnithin.com/sitemap-blogs.xml

@@ -3010,7 +3010,20 @@ button.is-loading::after {
 .site-modal-overlay.open .site-modal-dialog,
 .site-modal-overlay.open .lightbox-dialog {
   opacity: 1;
-  transform: translate3d(0, 0, 0) scale(1);
+  transform: none;
+}
+
+.video-modal-dialog {
+  width: min(780px, 100%);
+  transform: none;
+  will-change: opacity;
+  transition: opacity 0.24s ease;
+}
+
+.site-modal-overlay.open .video-modal-dialog {
+  opacity: 1;
+  transform: none;
+  will-change: auto;
 }
 
 .site-modal-header {
@@ -3027,6 +3040,9 @@ button.is-loading::after {
   margin: 0;
   font-size: 19px;
   font-weight: 700;
+  line-height: 1.3;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .site-modal-close {
@@ -3040,11 +3056,99 @@ button.is-loading::after {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
 }
 
 .site-modal-body {
   padding: 24px;
   overflow-y: auto;
+}
+
+.video-embed-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #020617;
+}
+
+.video-embed-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-poster-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 52dvh;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #0f172a;
+}
+
+.video-poster-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.video-poster-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.18) 0%, rgba(15, 23, 42, 0.72) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.video-poster-badge {
+  background: rgba(11, 75, 69, 0.92);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.video-poster-play {
+  position: static;
+  transform: none;
+  width: 58px;
+  height: 58px;
+}
+
+.video-poster-hint {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.68);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.video-modal-desc {
+  margin: 14px 0 14px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.video-modal-cta {
+  padding: 10px 20px;
+  font-size: 14px;
 }
 
 .booking-form-row {
@@ -3455,6 +3559,72 @@ button.is-loading::after {
     width: 38px;
     height: 38px;
   }
+
+  .site-modal-dialog {
+    border-radius: 10px;
+  }
+
+  .site-modal-header {
+    padding: 12px 14px;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .site-modal-header h3 {
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  .site-modal-body {
+    padding: 14px;
+  }
+
+  .video-embed-frame,
+  .video-poster-stage {
+    border-radius: 6px;
+  }
+
+  .video-poster-play {
+    width: 48px;
+    height: 48px;
+  }
+
+  .video-poster-hint {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .video-modal-desc {
+    margin: 12px 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .video-modal-cta {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 14px;
+    font-size: 13.5px;
+  }
+
+  .videos-grid-wrap {
+    margin: 28px auto 46px;
+    padding: 0 12px;
+    gap: 16px;
+  }
+
+  .video-thumb-wrap {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .video-card-info {
+    padding: 14px;
+  }
+
+  .video-card-info h3 {
+    font-size: 15.5px;
+  }
 }
 
 @media (max-width: 360px) {
@@ -3477,6 +3647,18 @@ button.is-loading::after {
     width: 36px;
     height: 36px;
   }
+
+  .site-modal-header {
+    padding: 10px 12px;
+  }
+
+  .site-modal-header h3 {
+    font-size: 14px;
+  }
+
+  .site-modal-body {
+    padding: 12px;
+  }
 }
 
 @media (max-height: 540px) {
@@ -3487,5 +3669,9 @@ button.is-loading::after {
   .lightbox-caption-bar {
     padding: 10px 14px;
     gap: 8px;
+  }
+
+  .video-poster-stage {
+    max-height: 44dvh;
   }
 }

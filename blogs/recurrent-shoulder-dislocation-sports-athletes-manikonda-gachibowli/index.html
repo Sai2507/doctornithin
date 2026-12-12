@@ -738,7 +738,7 @@
 
     <!-- Video Player Modal -->
     <div class="site-modal-overlay" id="videoModalOverlay" onclick="closeVideoModal()">
-      <div class="site-modal-dialog" style="width: min(780px, 100%)" onclick="event.stopPropagation()">
+      <div class="site-modal-dialog video-modal-dialog" onclick="event.stopPropagation()">
         <div class="site-modal-header">
           <h3 id="videoModalTitle">Clinical Video</h3>
           <button type="button" class="site-modal-close" aria-label="Close" onclick="closeVideoModal()">&times;</button>
@@ -1414,13 +1414,41 @@
       function openVideoModal(videoId) {
         clearTimeout(videoModalClearTimer);
         const v = (DB.videos || []).find((x) => x.id === videoId) || DB.videos[0];
+        const isInstagram = v.type === "instagram" || /instagram\.com/i.test(v.videoUrl || "");
+        const usePosterStage = isInstagram || IS_FILE;
+        const posterHint = isInstagram
+          ? "Watch Official Reel on Instagram &#8599;"
+          : "Watch Full Video on YouTube &#8599;";
+        const mediaHtml = usePosterStage
+          ? `
+          <a href="${esc(v.watchUrl)}" target="_blank" rel="noopener" class="video-poster-stage">
+            <img src="${esc(R.assetUrl(v.thumbnail))}" alt="${esc(v.title)}" />
+            <div class="video-poster-scrim">
+              <span class="video-poster-badge">${esc(v.category || "Video")}</span>
+              <span class="video-play-circle video-poster-play" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="8 5 19 12 8 19 8 5" />
+                </svg>
+              </span>
+              <span class="video-poster-hint">${posterHint}</span>
+            </div>
+          </a>`
+          : `
+          <div class="video-embed-frame">
+            <iframe
+              src="${esc(v.videoUrl)}"
+              title="${esc(v.title)}"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>`;
+
         document.getElementById("videoModalTitle").textContent = v.title;
         document.getElementById("videoModalBody").innerHTML = `
-          <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px; background:#000">
-            <iframe src="${esc(v.videoUrl)}" style="position:absolute; inset:0; width:100%; height:100%; border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-          </div>
-          <p style="margin:14px 0 12px; font-size:14.5px; color:#334155">${esc(v.description)}</p>
-          <a href="${esc(v.watchUrl)}" target="_blank" rel="noopener" class="btn-teal-pill" style="padding:10px 20px; font-size:14px">
+          ${mediaHtml}
+          <p class="video-modal-desc">${esc(v.description)}</p>
+          <a href="${esc(v.watchUrl)}" target="_blank" rel="noopener" class="btn-teal-pill video-modal-cta">
             Open Original Video &rarr;
           </a>`;
         requestAnimationFrame(() => {

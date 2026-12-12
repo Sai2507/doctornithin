@@ -1427,8 +1427,11 @@
       }
 
       let videoModalClearTimer = null;
+      let videoEmbedMountRaf = null;
       function openVideoModal(videoId) {
         clearTimeout(videoModalClearTimer);
+        cancelAnimationFrame(videoEmbedMountRaf);
+        const overlay = document.getElementById("videoModalOverlay");
         const v = (DB.videos || []).find((x) => x.id === videoId) || DB.videos[0];
         const isInstagram = v.type === "instagram" || /instagram\.com/i.test(v.videoUrl || "");
         const usePosterStage = isInstagram || IS_FILE;
@@ -1449,16 +1452,7 @@
               <span class="video-poster-hint">${posterHint}</span>
             </div>
           </a>`
-          : `
-          <div class="video-embed-frame">
-            <iframe
-              src="${esc(v.videoUrl)}"
-              title="${esc(v.title)}"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>`;
+          : `<div class="video-embed-frame" id="videoEmbedSlot"></div>`;
 
         document.getElementById("videoModalTitle").textContent = v.title;
         document.getElementById("videoModalBody").innerHTML = `
@@ -1467,13 +1461,35 @@
           <a href="${esc(v.watchUrl)}" target="_blank" rel="noopener" class="btn-teal-pill video-modal-cta">
             Open Original Video &rarr;
           </a>`;
-        requestAnimationFrame(() => {
-          document.getElementById("videoModalOverlay").classList.add("open");
-          syncBodyScrollLock();
-        });
+
+        overlay.classList.add("open");
+        syncBodyScrollLock();
+
+        if (!usePosterStage) {
+          const slot = document.getElementById("videoEmbedSlot");
+          if (slot) {
+            void slot.offsetWidth;
+            videoEmbedMountRaf = requestAnimationFrame(() => {
+              if (!overlay.classList.contains("open") || !slot.isConnected) return;
+              const embedUrl = /playsinline=/.test(v.videoUrl || "")
+                ? v.videoUrl
+                : `${v.videoUrl}${String(v.videoUrl).includes("?") ? "&" : "?"}playsinline=1`;
+              const iframe = document.createElement("iframe");
+              iframe.src = embedUrl;
+              iframe.title = v.title;
+              iframe.width = "100%";
+              iframe.height = "100%";
+              iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+              iframe.referrerPolicy = "strict-origin-when-cross-origin";
+              iframe.allowFullscreen = true;
+              slot.replaceChildren(iframe);
+            });
+          }
+        }
       }
 
       function closeVideoModal() {
+        cancelAnimationFrame(videoEmbedMountRaf);
         const overlay = document.getElementById("videoModalOverlay");
         overlay.classList.remove("open");
         syncBodyScrollLock();

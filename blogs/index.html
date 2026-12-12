@@ -772,14 +772,14 @@
           <img id="lightboxImg" src="" alt="" />
         </div>
         <div class="lightbox-caption-bar">
-          <div>
-            <div id="lightboxTitle" style="font-weight: 700; font-size: 16px"></div>
-            <div id="lightboxCaption" style="font-size: 13px; color: #cbd5e1; margin-top: 3px"></div>
+          <div class="lightbox-meta">
+            <div id="lightboxTitle" class="lightbox-title"></div>
+            <div id="lightboxCaption" class="lightbox-caption"></div>
           </div>
-          <div style="display: flex; gap: 8px; flex-shrink: 0">
-            <button type="button" class="btn-back-white" onclick="stepLightbox(-1)">&#8592; Prev</button>
-            <button type="button" class="btn-back-white" onclick="stepLightbox(1)">Next &#8594;</button>
-            <button type="button" class="site-modal-close" style="background: #ef4444" onclick="closeLightboxModal()">&times;</button>
+          <div class="lightbox-controls">
+            <button type="button" class="btn-back-white lightbox-nav-btn" aria-label="Previous photo" onclick="stepLightbox(-1)">&#8592; Prev</button>
+            <button type="button" class="btn-back-white lightbox-nav-btn" aria-label="Next photo" onclick="stepLightbox(1)">Next &#8594;</button>
+            <button type="button" class="site-modal-close lightbox-close-btn" aria-label="Close lightbox" onclick="closeLightboxModal()">&times;</button>
           </div>
         </div>
       </div>
@@ -787,7 +787,7 @@
 
     <!-- Video Player Modal -->
     <div class="site-modal-overlay" id="videoModalOverlay" onclick="closeVideoModal()">
-      <div class="site-modal-dialog" style="width: min(780px, 95vw)" onclick="event.stopPropagation()">
+      <div class="site-modal-dialog" style="width: min(780px, 100%)" onclick="event.stopPropagation()">
         <div class="site-modal-header">
           <h3 id="videoModalTitle">Clinical Video</h3>
           <button type="button" class="site-modal-close" aria-label="Close" onclick="closeVideoModal()">&times;</button>
@@ -1428,6 +1428,8 @@
       }
 
       function openDirectPhotoModal(src, title, caption) {
+        const matchIdx = filteredGalleryCache.findIndex((g) => g.image === src);
+        if (matchIdx >= 0) currentLightboxIdx = matchIdx;
         document.getElementById("lightboxImg").src = R.assetUrl(src);
         document.getElementById("lightboxImg").alt = title;
         document.getElementById("lightboxTitle").textContent = title;
@@ -1771,7 +1773,12 @@
       window.addEventListener("popstate", () => syncFromLocation(false));
       window.addEventListener("hashchange", () => syncFromLocation(false));
       window.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
+        const lightboxOpen = document.getElementById("lightboxModalOverlay")?.classList.contains("open");
+        if (lightboxOpen && e.key === "ArrowLeft") {
+          stepLightbox(-1);
+        } else if (lightboxOpen && e.key === "ArrowRight") {
+          stepLightbox(1);
+        } else if (e.key === "Escape") {
           closeAllDropdowns();
           closeMobileDrawer();
           closeBookingModal();
